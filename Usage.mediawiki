@@ -1,0 +1,49 @@
+==GUI Usage==
+Run from the desktop by clicking the icon for the executable file. You can drag and drop '''.frag''' , '''.fragparams''' and '''.png''' image files onto the main window and Fragmentarium will open a new tab for a .frag file or apply the parameter settings to the current fragment. Settings are stored in screen shot png files in a chunk named "frAg" and are automatically recognized by Fragmentarium.
+
+==Commandline Usage==
+
+Usage: ./Fragmentarium-2.5.2 [options] [filename.frag]
+
+Fragmentarium is a cross-platform IDE for exploring pixel based GPU graphics.
+
+Options:
+  -h, --help                 Displays this help.
+  -v, --version              Displays version information.
+  --verbose                  sets reporting of shader variables to console.
+  --style <style>            sets the application GUI style.
+                             Possible values are
+                             'Breeze','bb10dark','bb10bright','cleanlooks','gtk2
+                             ','cde','motif','plastique','QtCurve','Windows','Fu
+                             sion'.
+  -l, --language <language>  sets the application language.
+                             Possible values are 'en','de','ru','nl'.
+  -s, --script <script>      Fragmentarium script file to load. Must be ".fqs"
+                             filename extention.
+
+Arguments:
+  filename.frag              initial fragment to open.
+
+==Troubleshooting==
+
+===OpenGL version mismatch===
+
+FragM 2 expects an OpenGL 4.1 Compatibility Profile context.  Some drivers provide a lower version in Compatibility Profile, reserving higher versions for Core Profile. 
+
+Check it : 
+
+   glxinfo | grep "core profile"
+
+Unfortunately if FragM gets a lower version, it can crash on startup with a segmentation fault.
+
+====Mesa====
+
+Check if you are using MESA: 
+
+  glxinfo | grep version
+
+If using Mesa for OpenGL (most commonly on Linux with Free/Libre Open Source drivers) you can force Mesa to lie about its capabilities by setting an environment variable in the shell before launching FragM:
+
+  export MESA_GL_VERSION_OVERRIDE="4.6COMPAT"
+
+This may however merely postpone crashes until unsupported features are invoked.  Use at your own risk.
