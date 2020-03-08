@@ -1,0 +1,8 @@
+Fragmentarium comes in a few different flavors. The major differences are...
+*Version 1.0 has only the "time" variable for animating.
+*Version 1.0.31 introduces camera position Catmull-Rom spline based keyframing, parameter morphing with easing curves, target tracking auto focus, OpenEXR format input for textures and output for images, along with German, Dutch and Russian translations.
+*Version 2.0.0 brings samplerCube textures and double precision uniform widgets.
+*Version 2.5.+ is a move toward modernization and GL v4+ features
+---------------------------------------------
+
+[https://en.wikibooks.org/wiki/Fractals/fragmentarium You can find the unofficial wiki here]
