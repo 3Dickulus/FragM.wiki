@@ -1,0 +1,60 @@
+=Acknowledgements=
+
+Much of the inspiration and formulas for Fragmentarium came from the community at FractalForums.com and now FractalForums.org, including Tom Beddard, Jan Kadlec, Iñigo Quilez, Buddhi, Jesse and others. Special thanks goes out to Knighty, Kali and MBenesi for their great fragments. All fragments should include information about the origins - please notify me, if I have made any mis-attributions.
+
+The icons used are part of the Everaldo: Crystal project. 
+
+Fragmentarium is built using the Qt cross-platform GUI framework. 
+
+Translations by Fractal Forums users:
+* Russian SCORPION
+* Russian Crist-JRoger
+* German Sabine
+* Dutch Sabine
+
+Contributors, This means almost everyone at FractalForums.com and now FractalForums.org over the last 7 years?
+This list is not complete.
+
+* Syntopia
+* 3Dickulus
+* Adam Majewski
+* bermarte
+* Buddhi
+* cKleinhuis
+* Claude
+* Crist-JRodger
+* DarkBeam
+* Eiffie
+* Íñigo Quílez
+* Jesse
+* Kali
+* Knighty
+* M Benesi
+* mclarekin
+* Patryk Kizny
+* Stefan Gustavson
+* Sabine
+* SCORPION
+* SubBlue
+* tglad
+* Tryptophan
+* Vinz
+* _revers_
+
+...just to name a few, if anyone can add to this list it would be a great help. If you contributed an idea or fix to the GUI, source code or fragment library then I think your user/name deserves mention here too.
+
+=Other Docs=
+*official pages : 
+** [https://syntopia.github.io/Fragmentarium/index.html Fragmentarium home page]
+** [https://github.com/Syntopia/Fragmentarium Syntopia github page]
+** [http://blog.hvidtfeldts.net/index.php/category/fragmentarium/ Fragmentarium blog]
+** [http://blog.hvidtfeldts.net/index.php/2011/12/fragmentarium-faq/ Fragmentarium official FAQ]
+*Fractalforums : 
+** [http://www.fractalforums.com/fragmentarium-b210/ Fractal Forums page]
+** [http://www.fractalforums.com/fragmentarium/a-fragment-for-fragmenting-into-fragments-in-fragmentarium- programming page]
+** [http://www.fractalforums.com/fragmentarium-gallery/ FF gallery]
+* [https://www.flickr.com/groups/fragmentarium/ flicker group]
+* deviantart 
+** [https://www.deviantart.com/browse/all/?section=&global=1&q=fragmentarium deviantart search]
+** [https://fragmentarium.deviantart.com/  Fragmentarium deviantart group]
+* [https://en.wikibooks.org/wiki/Fractals/fragmentarium Fragmentarium on wikibooks]
