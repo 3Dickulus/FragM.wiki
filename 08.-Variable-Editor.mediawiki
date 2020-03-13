@@ -9,8 +9,8 @@ To create widgets for other types of uniforms
 
 The keyword '''uniform''' must always be present at the beginning of the line. <br>
 '''locktype''' can be one of ''locked notlocked notlockable alwayslocked'' defaults to ''notlocked'' <br>
-In the Menu/Edit/Preferences dialog you can select the behavior of lock handling. <br>
-'''Locked''' uniforms can be interpreted as '''#define'''s or as '''const'''s in the final GLSL code that gets sent to the GPU. <br>
+In the Menu/Edit/Preferences dialog you can select the behaviour of lock handling. <br>
+'''Locked''' uniforms can be interpreted as '''#define''' or as '''const''' in the final GLSL code that gets sent to the GPU. <br>
 
 '''type'''  and  '''widget''' can be one of these GLSL valid types and corresponding Fragmentarium widget.
 
@@ -52,6 +52,6 @@ In the Menu/Edit/Preferences dialog you can select the behavior of lock handling
 |}
 
 ==Notes==
-If the keyword ''Logarithmic'' is at the end of the line the slider will respond with output on a logarithmic scale. <br> (float, vec, double and dvec types only)
+If the keyword ''Logarithmic'' is at the end of the line the slider will respond with output on a logarithmic scale. (float, vec, double and dvec types only)
 
 All float type sliders have '''9''' decimal places while double types have '''18'''.
