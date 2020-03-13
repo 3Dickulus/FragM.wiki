@@ -1,3 +1,5 @@
+[[File:Screenshot_20200313_163334.png|thumbnail|right|Screen shot of Fragmentarium]]
+
 Fragmentarium is an open source, cross-platform IDE by [http://blog.hvidtfeldts.net/index.php/about/ Mikael Hvidtfeldt Christensen ] for exploring pixel based graphics on the GPU. It is inspired by Adobe's Pixel Bender, but uses GLSL, and is created specifically with fractals and generative systems in mind."<br>
 
 Features:
