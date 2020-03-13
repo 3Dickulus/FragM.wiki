@@ -1,5 +1,5 @@
 ==Examples==
-Contains 233 files in 16 sub-folders, this tree is duplicated in the Examples menu, just select one and it will be loaded into a new tab.
+Contains over 200 files in 16 sub-folders, this tree is duplicated in the Examples menu, just select one and it will be loaded into a new tab.
 
 ==Examples/Tutorials==
 Contains 19 tutorial frags that demonstrate specific features or techniques.<br>
