@@ -1,0 +1,169 @@
+=Main Window=
+[[File:Screenshot 20170818 214104.png|thumb|Screenshot]]
+
+'''Top''' , Program Menus and dynamic menus
+
+'''Tool Bar''' , Buffer size, Build, Progressive/Animation stop start rewind, Subframe setting and readout, Current time setting and readout.
+
+'''Left''' , Fragment editor, hide by dragging the splitter bar all the way to the left
+
+'''Middle''' , GL rendering area
+
+'''Right''' , Variable widgets (uniforms) dock window, can float or be hidden
+
+'''Bottom''' , Log dock window, can float or be hidden
+
+'''Status Bar''' , relays info messages, has XYZ readout for cursor pos, rendered frames per second.
+
+=Menus=
+==File==
+'''New''' : Creates a new tab with a simple DE function.
+
+'''Open''' : Creates a new tab and loads the selected fragment file.
+
+'''Save''' : Writes the currently active tab to file.
+
+'''Save As''' : Writes the currently active tab to filename selected by user.
+
+'''Recent files list''' : History.
+
+'''Close Tab''' : Closes the currently active tab and associated windows.
+
+'''Exit Application''' : Quits Framentarium, user will be prompted if there are unsaved changes.
+
+
+==Edit==
+'''Cut''' : Cuts selected text to clipboard.
+
+'''Copy''' : Copies selected text to clipboard.
+
+'''Paste''' : Pastes current clipboard contents.
+
+'''Find''' : Locate selected text, if no selected text request user input.
+
+'''Shader Asm''' : Displays GPU assembler code for currently active shaders. (nVidia only)
+
+'''Indent Script''' : Indent selected text.
+
+'''Insert Command''' -> 
+
+'''Preprocessor Commands''' : Inserts the selected preprocessor command at the cursor or replaces selected text.
+
+'''Special Uniforms''' : Inserts the selected uniform variable at the cursor or replaces selected text.
+
+'''Include File (from Preferences Path)''' : Creates an #include fileName statement at the current cursor position.
+
+'''Insert Preset (from Current Settings)''' : Appends a new named preset to the text editor.
+
+'''Add Easing Curve''' : Creates easingcurve settings for the currently selected slider.
+
+'''Add Key Frame''' : Appends a preset with only camera position information.
+
+'''Select Key Frame''' : Highlights the text associated with the currently listed keyframe from the variable editor pulldown menu.
+
+'''Preferencess''' : Global program settings.
+
+==Render==
+'''Build Systems''' : Compiles the shaders.
+
+'''High Resolution and Animation Render''' : Opens the rendering dialog.
+
+'''Output Preprocessed Script (debug)''' : Creates a new tab with the main fragment script after parsing all included files.
+
+'''Full Screen (ESC key toggle)''' : Switch to full screen mode.
+
+'''Save Screen Shot''' : Saves the current GL area. When image format is png the settings are saved in the "fRAg" chunk, Fragmentarium will recognize this chunk if the screen shot png file is dragged and dropped onto the main window and will attempt to apply those settings to the current fragment.
+
+'''Edit Command Script''' : Opens a simple editor and allows creating, loading and running a .fqs file, see fqScript folder for examples.
+
+'''Video Encoding''' : Opens a dialog where the user can select mencoder or ffmpeg to create videos from a folder of generated images.
+
+==Parameters==
+'''Reset All''' : Resets all uniforms to their specified default values.
+
+'''Copy Settings''' : Copies all variable settings to the clipboard.
+
+'''Copy Group''' : Copies a single group (variable editor tab) to the clipboard.
+
+'''Paste from Clipboard''' : Pastes clipbaord contents into variable editor.
+
+'''Paste Selected Text''' : Pastes the selected text (usually from a preset in the code window) into the variable editor.
+
+'''Save to File''' : Creates a parameters file.
+
+'''Load from File''' : Loads a parameters file.
+
+==Examples==
+This menu is populated dynamically at runtime from the contents of the currently active [[Fractals/fragmentarium#Examples|Examples folder]]. Selecting a fragment will load the file into a new tab and execute build.
+
+==Windows==
+These are parts of the main window that can be displayed or hidden. Right mouse button click in the empty part of the menu bar will show this menu as a popup.
+
+'''Log'''
+
+'''Variable Editor (uniforms)'''
+
+'''File Toolbar'''
+
+'''Edit Toolbar'''
+
+'''Buffer Dimensions'''
+
+'''Render Toolbar'''
+
+'''Rendering Mode'''
+
+'''Time'''
+
+==Help==
+These should be self explanitory.
+
+'''About'''
+
+'''Show Welcome Note'''
+
+'''Mouse and Keyboard Help'''
+
+'''Scripting General Help'''
+
+'''Scripting Parameter Help'''
+
+'''Scripting Image Anim Dialog Help'''
+
+'''Scripting Control Help'''
+
+'''Clear Texture Cache'''
+
+[http://syntopia.github.com/Fragmentarium/ '''Project Homepage'''] (web link)
+
+[http://www.fractalforums.com/fragmentarium/ '''Fragmentarium@FractalForums'''] (web link)
+
+[http://www.digilanti.org/fragmentarium/ '''Fragmentarium 3Dickulus'''] (web link)
+
+[http://flickr.com/groups/fragmentarium/ '''Flickr Fragmentarium Group'''] (web link)
+
+[http://www.opengl.org/registry/ '''GLSL Specifications'''] (web link)
+
+[http://blog.hvidtfeldts.net/index.php/2011/06/distance-estimated-3d-fractals-part-i/ '''Introduction to Distance Estimated Fractals'''] (web link)
+
+[http://blog.hvidtfeldts.net/index.php/2011/12/fragmentarium-faq/ '''Fragmentarium FAQ'''] (web link)
+
+
+==EXR Tools==
+When OpenEXR is installed on your system this menu should be populated with these commands. Selecting a command from this menu will display a usage help dialog, these are all commandline programs and only information about the command is shown here.
+
+'''exrenvmap'''
+
+'''exrheader'''
+
+'''exrmakepreview'''
+
+'''exrmaketiled'''
+
+'''exrmultipart'''
+
+'''exrmultiview'''
+
+'''exrstdattr'''
+
+If the '''EXR Tools''' menu exists but shows no entries you can set the '''EXR binaries path''' via '''Preferences...''' from the '''Edit''' menu.
