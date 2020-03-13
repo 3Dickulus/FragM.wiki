@@ -116,7 +116,7 @@ These are parts of the main window that can be displayed or hidden. Right mouse 
 '''Time'''
 
 ==Help==
-These should be self explanitory.
+These should be self explanatory.
 
 '''About'''
 
