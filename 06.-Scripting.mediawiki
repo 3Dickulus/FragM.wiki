@@ -1,7 +1,5 @@
 
 Fragmentarium can be controlled via scripting commands available in '''fqs'''cript files.
-=Note:=
-All commands must be prefixed with '''app.''' when used in fqScripts as in app.setFrame(2360)
 
 ==General==
 
@@ -116,3 +114,5 @@ For user implemented test in script to break out of the script control loop or e
     void tileBasedRender();
 Begins rendering the current frame or range of frames applying the current state for keyframes and active easing settings.
 
+=Note:=
+All commands must be prefixed with '''app.''' when used in fqScripts as in app.setFrame(2360)
