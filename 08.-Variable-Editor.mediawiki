@@ -1,5 +1,5 @@
 
-==Uniform Widgets==
+=Uniforms=
 
 The line: ''uniform float Angle; slider[45.00,0,360]'' in the GLSL editor will make a simple variable editor widget appear.
 
