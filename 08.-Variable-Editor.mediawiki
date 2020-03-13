@@ -1,4 +1,6 @@
-=Uniform Widgets=
+
+==Uniform Widgets==
+
 The line: ''uniform float Angle; slider[45.00,0,360]'' in the GLSL editor will make a simple variable editor widget appear.
 
 To create widgets for other types of uniforms
@@ -9,8 +11,6 @@ The keyword '''uniform''' must always be present at the beginning of the line. <
 '''locktype''' can be one of ''locked notlocked notlockable alwayslocked'' defaults to ''notlocked'' <br>
 In the Menu/Edit/Preferences dialog you can select the behavior of lock handling. <br>
 '''Locked''' uniforms can be interpreted as '''#define'''s or as '''const'''s in the final GLSL code that gets sent to the GPU. <br>
-
-If the keyword ''Logarithmic'' is at the end of the line the slider will respond with output on a logarithmic scale. <br> (float, vec, double and dvec types only)
 
 '''type'''  and  '''widget''' can be one of these GLSL valid types and corresponding Fragmentarium widget.
 
@@ -51,5 +51,7 @@ If the keyword ''Logarithmic'' is at the end of the line the slider will respond
 | ''uniform'' || '''dvec4''' || ''name'' || '''color[min,default,max, R, G, B]''' ''slider with color selector''
 |}
 
+==Notes==
+If the keyword ''Logarithmic'' is at the end of the line the slider will respond with output on a logarithmic scale. <br> (float, vec, double and dvec types only)
 
 All float type sliders have '''9''' decimal places while double types have '''18'''.
