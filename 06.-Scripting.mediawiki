@@ -1,7 +1,9 @@
 
 Fragmentarium can be controlled via scripting commands available in '''fqs'''cript files.
+=Note:=
+All commands must be prefixed with '''app.''' when used in fqScripts as in app.setFrame(2360)
 
-==General commands==
+==General==
 
     void setFrame(int);
 Sets the current frame number.
@@ -18,8 +20,6 @@ Opens a new editor tab, loads the named fragment file, initializes default prese
     bool initializeFragment();
 Returns success or fail.
 Must be called after altering a locked variable before rendering an image.
-
-
 
 ==Parameter commands==
 
@@ -57,8 +57,6 @@ Returns a string representing the value(s) for the named parameter, user must pa
 
     void applyPresetByName(String);
 Applies the named preset.
-
-
 
 ==Hires image and animation dialog commands==
 
