@@ -1,5 +1,4 @@
 =Main Window=
-[[File:Screenshot 20170818 214104.png|thumb|Screenshot]]
 
 '''Top''' , Program Menus and dynamic menus
 
@@ -97,7 +96,7 @@
 This menu is populated dynamically at runtime from the contents of the currently active [[Fractals/fragmentarium#Examples|Examples folder]]. Selecting a fragment will load the file into a new tab and execute build.
 
 ==Windows==
-These are parts of the main window that can be displayed or hidden. Right mouse button click in the empty part of the menu bar will show this menu as a popup.
+These are parts of the main window that can be displayed, hidden or detached from the main window. Right mouse button click in the empty part of the menu bar will show this menu as a popup.
 
 '''Log'''
 
