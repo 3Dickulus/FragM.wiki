@@ -1,0 +1,42 @@
+(from syntopia.github.io)
+Fragmentarium adds a few additional preprocessor commands.
+
+
+ #include "some.frag"
+Simply includes the referenced file. If the filename is a relative filename, Fragmentarium first searches for the file relative to the location of the current executing file (if it is saved), otherwise the paths specified in the 'include path' preference are searched.
+
+
+ #camera 3D
+Tells Fragmentarium to setup a 3D camera model, making it possible to adjust the camera using the mouse on the canvas.
+
+
+ #camera 2D
+Tells Fragmentarium to setup a 2D camera model. 
+
+
+ #group parameter group name
+Makes it possible to order GUI elements in groups.
+
+
+ #info "hello there"
+Outputs info when compiling the fragment. Useful for attributions.
+
+
+ #includeonly "some.frag"
+Experimental. Includes 'some.frag', but will ignore any 'include' commands in that file.
+
+
+ #replace "before" "after"
+Experimental. Replaces the given patterns in all subsequent read lines (not in previously parsed lines).
+
+
+ #donotrun
+Tells Fragmentarium that it should not attempt to run this file - it is meant be included from another file.
+
+
+ #preset name
+Marks the beginning of a section with parameter settings. These will appear in a drop-down combobox in the parameter editor window.
+
+
+ #endpreset
+Marks the end of a section with parameter settings.
