@@ -1,0 +1,16 @@
+==Examples==
+Contains 233 files in 16 sub-folders, this tree is duplicated in the Examples menu, just select one and it will be loaded into a new tab.
+
+==Examples/Tutorials==
+Contains 19 tutorial frags that demonstrate specific features or techniques.<br>
+
+The rest of the folders in Examples/ contain frags from a number of contributors, see Acknowledgements
+
+==fqScript==
+Contains some example '''F'''ragmentarium '''Q'''t '''S'''cript files that can be loaded, edited, executed and saved from within Fragmentarium.
+
+==Misc==
+Contains '''opt'''ions files for the video encoders, this folder is also intended for tool scripts like ''mkcombined.sh'' and the glsl.xml that describes highlighting for the code editor, at the end of glsl.xml there are places for user selectable colors and style hints so one can customize the highlighting to their own tastes.
+
+==Languages==
+Contains GUI translation files for Dutch, German and Russian contributed by Sabine, Crist-JRoger and SCORPION.
