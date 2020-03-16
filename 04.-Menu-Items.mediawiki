@@ -1,18 +1,17 @@
 =Main Window=
+'''Top''' : Program Menus and dynamic menus
 
-'''Top''' , Program Menus and dynamic menus
+'''Tool Bar''' : Buffer size, Build, Progressive/Animation stop start rewind, Subframe setting and readout, Current time setting and readout.
 
-'''Tool Bar''' , Buffer size, Build, Progressive/Animation stop start rewind, Subframe setting and readout, Current time setting and readout.
+'''Left''' : Fragment editor, hide by dragging the splitter bar all the way to the left
 
-'''Left''' , Fragment editor, hide by dragging the splitter bar all the way to the left
+'''Middle''' : GL rendering area
 
-'''Middle''' , GL rendering area
+'''Right''' : Variable widgets (uniforms) dock window, can float or be hidden
 
-'''Right''' , Variable widgets (uniforms) dock window, can float or be hidden
+'''Bottom''' : Log dock window, can float or be hidden
 
-'''Bottom''' , Log dock window, can float or be hidden
-
-'''Status Bar''' , relays info messages, has XYZ readout for cursor pos, rendered frames per second.
+'''Status Bar''' : relays info messages, has XYZ readout for cursor pos, rendered frames per second.
 
 =Menus=
 ==File==
@@ -93,7 +92,7 @@
 '''Load from File''' : Loads a parameters file.
 
 ==Examples==
-This menu is populated dynamically at runtime from the contents of the currently active [[Fractals/fragmentarium#Examples|Examples folder]]. Selecting a fragment will load the file into a new tab and execute build.
+This menu is populated dynamically at runtime from the contents of the currently active Examples folder. Selecting a fragment will load the file into a new tab and execute build.
 
 ==Windows==
 These are parts of the main window that can be displayed, hidden or detached from the main window. Right mouse button click in the empty part of the menu bar will show this menu as a popup.
