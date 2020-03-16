@@ -15,31 +15,33 @@
 
 =Menus=
 ==File==
-'''New''' : Creates a new tab with a simple DE function.
+'''New''' Ctrl+N : Creates a new tab with a simple DE function.
 
-'''Open''' : Creates a new tab and loads the selected fragment file.
+'''Open''' Ctrl+O : Creates a new tab and loads the fragment selected in the file dialog.
 
-'''Save''' : Writes the currently active tab to file.
+'''Reload''' Ctrl+R : Reads fragment source for the currently active tab from file.
 
-'''Save As''' : Writes the currently active tab to filename selected by user.
+'''Save''' Ctrl+S : Writes the currently active tab to file.
 
-'''Recent files list''' : History.
+'''Save As''' Ctrl+Shift+S : Writes the currently active tab to filename selected in the file dialog.
 
-'''Close Tab''' : Closes the currently active tab and associated windows.
+'''Recent files list''' : History. Configure options via Edit->Preferences
 
-'''Exit Application''' : Quits Framentarium, user will be prompted if there are unsaved changes.
+'''Close Tab''' Ctrl+W : Closes the currently active tab and associated windows.
+
+'''Exit Application''' Ctrl+Q : Quits Framentarium, user will be prompted if there are unsaved changes.
 
 
 ==Edit==
-'''Cut''' : Cuts selected text to clipboard.
+'''Cut''' Ctrl+X : Cuts selected text to clipboard.
 
-'''Copy''' : Copies selected text to clipboard.
+'''Copy''' Ctrl+C : Copies selected text to clipboard.
 
-'''Paste''' : Pastes current clipboard contents.
+'''Paste''' Ctrl+V : Pastes current clipboard contents.
 
-'''Find''' : Locate selected text, if no selected text request user input.
+'''Find''' Ctrl+F : Locate selected text, if no selected text request user input.
 
-'''Shader Asm''' : Displays GPU assembler code for currently active shaders. (nVidia only)
+'''Shader Asm''' Ctrl+A : Displays GPU assembler code for currently active shaders. (nVidia only)
 
 '''Indent Script''' : Indent selected text.
 
@@ -53,16 +55,18 @@
 
 '''Insert Preset (from Current Settings)''' : Appends a new named preset to the text editor.
 
-'''Add Easing Curve''' : Creates easingcurve settings for the currently selected slider.
+'''Add Easing Curve''' F7 : Creates easingcurve settings for the currently selected slider.
 
-'''Add Key Frame''' : Appends a preset with only camera position information.
+'''Add Key Frame''' F8 : Appends a preset with only camera position information.
 
-'''Select Key Frame''' : Highlights the text associated with the currently listed keyframe from the variable editor pulldown menu.
+'''Select Key Frame''' F9 : Highlights the text associated with the currently listed keyframe from the variable editor pulldown menu.
 
-'''Preferencess''' : Global program settings.
+'''Timeline Editor''' : Opens the Timeline editor.
+
+'''Preferences''' : Global program settings.
 
 ==Render==
-'''Build Systems''' : Compiles the shaders.
+'''Build Systems''' F5 : Compiles the shaders.
 
 '''High Resolution and Animation Render''' : Opens the rendering dialog.
 
@@ -72,20 +76,20 @@
 
 '''Save Screen Shot''' : Saves the current GL area. When image format is png the settings are saved in the "fRAg" chunk, Fragmentarium will recognize this chunk if the screen shot png file is dragged and dropped onto the main window and will attempt to apply those settings to the current fragment.
 
-'''Edit Command Script''' : Opens a simple editor and allows creating, loading and running a .fqs file, see fqScript folder for examples.
+'''Edit Command Script''' Ctrl+E : Opens a simple editor and allows creating, loading and running a .fqs file, see fqScript folder for examples.
 
 '''Video Encoding''' : Opens a dialog where the user can select mencoder or ffmpeg to create videos from a folder of generated images.
 
 ==Parameters==
-'''Reset All''' : Resets all uniforms to their specified default values.
+'''Reset All''' F1 : Resets all uniforms to their specified default values.
 
-'''Copy Settings''' : Copies all variable settings to the clipboard.
+'''Copy Settings''' F2 : Copies all variable settings to the clipboard.
 
-'''Copy Group''' : Copies a single group (variable editor tab) to the clipboard.
+'''Copy Group''' Shift+F2 : Copies a single group (variable editor tab) to the clipboard.
 
-'''Paste from Clipboard''' : Pastes clipbaord contents into variable editor.
+'''Paste from Clipboard''' F3 : Pastes clipbaord contents into variable editor.
 
-'''Paste Selected Text''' : Pastes the selected text (usually from a preset in the code window) into the variable editor.
+'''Paste Selected Text''' Shift+F3 : Pastes the selected text (usually from a preset in the code window) into the variable editor.
 
 '''Save to File''' : Creates a parameters file.
 
