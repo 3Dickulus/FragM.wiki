@@ -11,7 +11,9 @@
 
 '''Bottom''' : Log dock window, can float or be hidden
 
-'''Status Bar''' : relays info messages, has XYZ readout for cursor pos, rendered frames per second.
+'''Status Bar''' : relays info messages, XYZ readout for cursor position, distance to point, frames per second.
+
+All of the parts of the GUI can be detached and rearranged except the program menu and the status bar, pressing the Escape key toggles fullscreen mode, this mode hides the text editor, program menu and status bar.
 
 =Menus=
 ==File==
