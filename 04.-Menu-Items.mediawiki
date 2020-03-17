@@ -63,7 +63,7 @@ All of the parts of the GUI can be detached and rearranged except the program me
 
 '''Select Key Frame''' F9 : Highlights the text associated with the currently listed keyframe from the variable editor pulldown menu.
 
-'''Timeline Editor''' : Opens the Timeline editor.
+'''Timeline Editor''' : Opens the Timeline editor. (RMB on time slider)
 
 '''Preferences''' : Global program settings.
 
