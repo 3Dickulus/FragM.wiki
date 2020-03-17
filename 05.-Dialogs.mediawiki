@@ -1,15 +1,15 @@
 =Main Window Dialogs=
 {|
 |-
-| '''High Resolution and Animation Render'''  : Opens the render dialog. Here you can render a single image or a range of images for animation.|| [[File:High_Resolution_and_Animation_Dialog.png|thumb|High Resolution and Animation Dialog]]
+| '''High Resolution and Animation Render'''  : Opens the render dialog. Here you can render a single image or a range of images for animation.|| [[High_Resolution_and_Animation_Dialog.png| High Resolution and Animation Dialog]]
 |-
-| '''Easing Curves''' : This dialog represents the easing options available for the currently selected slider. || [[File:Easing_Curve_Dialog.png|thumb|Easing Curve Dialog]]
+| '''Easing Curves''' : This dialog represents the easing options available for the currently selected slider. || [[Easing_Curve_Dialog.png|Easing Curve Dialog]]
 |-
-| '''Timeline''' : A crude representation of keframes and easing curves, still under development. || [[File:Timeline_Dialog.png|thumb|Timeline Dialog]]
+| '''Timeline''' : A crude representation of keframes and easing curves, still under development. || [[Timeline_Dialog.png|Timeline Dialog]]
 |-
-| '''Preferences''' : Main program global options. || [[File:Preferences_Dialog.png|thumb|Preferences Dialog]]
+| '''Preferences''' : Main program global options. || [[Preferences_Dialog.png|Preferences Dialog]]
 |-
-| '''Video Encoding''' : To setup mencoder or ffmpeg, some example options files are in the Misc folder. || [[File:Video_Encoding_Dialog.png|thumb|Video Encoding Dialog]]
+| '''Video Encoding''' : To setup mencoder or ffmpeg, some example options files are in the Misc folder. || [[Video_Encoding_Dialog.png|Video Encoding Dialog]]
 |-
-| '''Assembler dump''' : For viewing shader assembly language. || [[File:Assembler_Dump.png|thumb|View assembler dump]]
+| '''Assembler dump''' : For viewing shader assembly language. || [[Assembler_Dump.png|View assembler dump.]]
 |}
