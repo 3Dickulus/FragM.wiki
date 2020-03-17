@@ -3,7 +3,7 @@ Run from the desktop by clicking the icon for the executable file. You can drag 
 
 ==Commandline Usage==
 
-Usage: ./Fragmentarium-2.5.2 [options] [filename.frag]
+Usage: ./Fragmentarium-2.5.3 [options] [filename.frag]
 
 Fragmentarium is a cross-platform IDE for exploring pixel based GPU graphics.
 
