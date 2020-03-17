@@ -26,7 +26,7 @@ Arguments:
 
 ==Troubleshooting==
 
-===OpenGL version mismatch===
+===OpenGL===
 
 FragM 2 requests OpenGL 4.5 Compatibility Profile on linux and Windows, OpenGL 4.1 Core for OSX and can be compiled for OpenGL 3.2. Some drivers provide a lower version in Compatibility Profile, reserving higher versions for Core Profile. 
 
