@@ -13,7 +13,7 @@
 
 '''Status Bar''' : relays info messages, XYZ readout for cursor position, distance to point, frames per second.
 
-All of the parts of the GUI can be detached and rearranged except the program menu and the status bar, pressing the Escape key toggles fullscreen mode, this mode hides the text editor, program menu and status bar.
+All of the parts of the GUI can be detached and rearranged except the program menu and the status bar, pressing the Escape key toggles fullscreen mode, this mode hides the text editor, program menu and status bar, menu access is still available via Shift+RMB.
 
 =Menus=
 ==File==
