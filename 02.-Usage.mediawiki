@@ -47,3 +47,7 @@ If using Mesa for OpenGL (most commonly on Linux with Free/Libre Open Source dri
   export MESA_GL_VERSION_OVERRIDE="4.6COMPAT"
 
 This may however merely postpone crashes until unsupported features are invoked.  Use at your own risk.
+
+==Note==
+
+Please read the [http://blog.hvidtfeldts.net/index.php/2011/12/fragmentarium-faq/ Fragmentarium FAQ] for info about the GPU watchdog on Windows if startup is ok but heavy rendering shuts down the program.
