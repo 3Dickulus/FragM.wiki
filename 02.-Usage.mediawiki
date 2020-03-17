@@ -1,4 +1,4 @@
-==GUI Usage==
+==Desktop Usage==
 Run from the desktop by clicking the icon for the executable file. You can drag and drop '''.frag''' , '''.fragparams''' and '''.png''' image files onto the main window and Fragmentarium will open a new tab for a .frag file or apply the parameter settings to the current fragment. Settings are stored in screen shot png files in a chunk named "frAg" and are automatically recognized by Fragmentarium.
 
 ==Commandline Usage==
