@@ -54,4 +54,4 @@ In the Menu/Edit/Preferences dialog you can select the behaviour of lock handlin
 ==Notes==
 If the keyword ''Logarithmic'' is at the end of the line the slider will respond with output on a logarithmic scale. (float, vec, double and dvec types only)
 
-float and type sliders have '''9''' decimal places while double types have '''18'''.
+float type sliders have '''9''' decimal places while double types have '''18'''.
