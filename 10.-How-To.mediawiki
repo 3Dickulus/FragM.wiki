@@ -26,11 +26,9 @@
 # Press the "F9" key to block mark the current keyframe in the text editor.<br /> ("Apply" does this for you)
 # In the menu select "Edit->Insert Command->Presets->Insert Preset From Current Settings"<br /> or press the "F8" key.
 
- You will be shown "KeyFrame.nnn" where nnn is the same number as the currently selected frame.<br /> New camera coordinates will replace the block marked keyframe.
+ You will be shown "KeyFrame.nnn" where nnn is the same number as the currently<br /> selected frame. New camera coordinates will replace the block marked keyframe.
 
  That is it, done! this is how tutorial 30 was created.
-
- Camera path KeyFrame presets are only saved to a file when you save the GLSL script.
 
  CTRL+S will save the current frag to file with no dialog, overwrites existing file.
 
@@ -84,8 +82,8 @@ void init() {
 	 rot = rotationMatrix3(normalize(RotVector), RotAngle);
 }
 
-// This is my power function, based on the standard spherical coordinates as defined here:
-// http://en.wikipedia.org/wiki/Spherical_coordinate_system
+// This is my power function, based on the standard spherical coordinates
+// as defined here http://en.wikipedia.org/wiki/Spherical_coordinate_system
 //
 // It seems to be similar to the one Quilez uses:
 // http://www.iquilezles.org/www/articles/mandelbulb/mandelbulb.htm
@@ -273,12 +271,10 @@ Up = 0.0484982,0.797152,0.601827
 {|
 ! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/31%20-%20Simple%20Focal%20Plane%20Tracking%20Target.frag 31 - Simple Focal Plane Tracking Target.frag]
 |-
-| Add this line to your frag code, preferably in the "Camera" group if the AutoFocus widget doesn't already exist...
+| Add this line to your frag code, preferably in the "Camera" group<br /> if the AutoFocus widget doesn't already exist...
  uniform bool AutoFocus; checkbox[false]
 
-Now you can enable/disable focal plane target tracking, the focal plane default maximum distance is 5,
-
-if you need more than that open the .frag file that contains the "FocalPlane" widget and edit the maximum...
+Now you can enable/disable focal plane target tracking, the focal plane<br /> default maximum distance is 5, if you need more than that open the .frag file<br /> that contains the "FocalPlane" widget and edit the maximum...
 
  uniform float FocalPlane; slider[0,1,5]
 
@@ -286,9 +282,9 @@ to what ever you need like...
 
  uniform float FocalPlane; slider[0,1,50]
 
-Keep in mind that the target floats around at some distance from the camera, dynamically adjusted (sometimes a lot) as you navigate, it is generally beyond what you are looking at and will need to be set before you create a keyframe or they will need to be adjusted by hand in the keyframe presets.
+Keep in mind that the target floats around at some distance from the camera,<br /> dynamically adjusted (sometimes a lot) as you navigate, it is generally beyond<br /> what you are looking at and will need to be set before you create a keyframe or<br /> they will need to be adjusted by hand in the keyframe presets.
 
- NOTE:Mid Mouse Button Click on the fractal object should set the target at the surface of the fractal where you click.
+ NOTE:Mid Mouse Button Click on the fractal object should set the target<br /> at the surface of the fractal where you click.
 
 |-
 | Source code
@@ -341,8 +337,8 @@ void init() {
 	 rot = rotationMatrix3(normalize(RotVector), RotAngle);
 }
 
-// This is my power function, based on the standard spherical coordinates as defined here:
-// http://en.wikipedia.org/wiki/Spherical_coordinate_system
+// This is my power function, based on the standard spherical coordinates
+// as defined here http://en.wikipedia.org/wiki/Spherical_coordinate_system
 //
 // It seems to be similar to the one Quilez uses:
 // http://www.iquilezles.org/www/articles/mandelbulb/mandelbulb.htm
@@ -583,45 +579,45 @@ Up = 0,1,0
 |-
 |
 <p>
-Easing curve settings can be saved by using "Range" in the preset name like "#preset Range-100-200", the frame numbers have no impact on the easing curve values and are ignored, they are so the human can be reminded of what this range covers, allows for unique names like "Range-fogIn" "Range-fogOut" etc., only active easing curves will be saved, these ranges can also be applied via fqScript eg: applyPresetByName("Range-fogIn")
+Easing curve settings can be saved by using "Range" in the preset name like<br /> "#preset Range-100-200", the frame numbers have no impact on the easing curve<br /> values and are ignored, they are so the human can be reminded of what this range<br /> covers, allows for unique names like "Range-fogIn" "Range-fogOut" etc., only active<br /> easing curves will be saved, these ranges can also be applied via fqScript<br /> eg: applyPresetByName("Range-fogIn")
 </p>
-These can be placed in the "Default" preset so that when a frag is loaded from cmdline eg:remote machine, they will be active immediately. They might look like this...
+These can be placed in the "Default" preset so that when a frag is loaded from cmdline<br /> eg:remote machine, they will be active immediately. They might look like this...
 
  Cycles1:CosineCurve:44:1:24:1:240:0.3:1:1.7:1:0
  Power1:SineCurve:43:1:6:20:220:0.3:1:1.7:1:0
  RotAngle1:OutInBack:36:0:360:40:200:0.3:1:1.7:1:0
 
-Variable names are suffixed with their slider number, so each vec slider can have an easing curve setting.<br>
-The items on each line are used as follows...
+Variable names are suffixed with their slider number, so each vec slider can have an<br /> easing curve setting. The items on each line are used as follows...
 
  [Variable Name]:[Ease Name]:[Ease Type]:[start frame]:[end frame]:[begin parameter value]:[end parameter value]:[period]:[amplitude]:[overshoot]:[loops]:[pong]
 
-yes yes a lot of silly things to remember but fortunately there's a nice little GUI for all that :)<br>
-<br>
+yes yes a lot of silly things to remember but fortunately there's a nice GUI for all that :)<br /><br />
+
 # load tutorial 32
 # Select the "Mandelbulb" tab
 # Select the "Power" slider
 # Push "F7" key (or menu item "Edit->Add Easing Curve")
 # Change some settings
 # Select OK that is it, done!
-<br>
-Frames before start frame will use start value until start frame is reached.<br>
-Frames after finish frame will use finish value until end of animation is reached.<br>
-These become active when the animation is playing.<br>
-<br>
-When you do this to a variable that already has a curve you will be prompted "Apply" "Discard" "Cancel"<br>
-<br>
-"Apply" will change these settings for this variable (like it, keep it)<br>
-"Discard" will delete the settings for this variable (clean up, no animating)<br>
-"Cancel" does nothing<br>
-<br>
+
+
+Frames before start frame will use start value until start frame is reached.<br />
+Frames after finish frame will use finish value until end of animation is reached.<br />
+These become active when the animation is playing.<br />
+<br />
+When you do this to a variable that already has a curve you will be prompted...<br />
+<br />
+"Apply" will change these settings for this variable (like it, keep it)<br />
+"Discard" will delete the settings for this variable (clean up, no animating)<br />
+"Cancel" does nothing<br />
+<br />
 This only saves the changes internally, if you like the result then<br>
-<br>
+<br />
 # you need to save parameters file or
 # add a new preset with a new name and save the GLSL script or
-# render a highres or anim to create "frag-name_Files" folder. This will have all of your easing curve settings in a single default preset.<br>
-<br>
-Easing curve settings should all be in one named (not keyframe) preset.<br>
+# render a highres or anim to create "frag-name_Files" folder.<br /> This will have all of your easing curve settings in a single default preset.
+<br />
+Easing curve settings should all be in one named (not keyframe) preset.<br />
 
 |-
 | Source code
@@ -665,8 +661,8 @@ void init() {
 	rot = rotationMatrix3(normalize(RotVector), RotAngle);
 }
 
-// This is my power function, based on the standard spherical coordinates as defined here:
-// http://en.wikipedia.org/wiki/Spherical_coordinate_system
+// This is my power function, based on the standard spherical coordinates
+// as defined here http://en.wikipedia.org/wiki/Spherical_coordinate_system
 //
 // It seems to be similar to the one Quilez uses:
 // http://www.iquilezles.org/www/articles/mandelbulb/mandelbulb.htm
