@@ -5,14 +5,14 @@
 ! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/30%20-%20Simple%20Keyframe%20Animation.frag 30 - Simple Keyframe Animation.frag]
 |-
 | # Select "Progressive" and "Stop" from the rendermode toolbar.
-# Select Menu Item... Edit->Insert Command->Presets->Insert Preset From Current Settings or Push the "F8" key.
-# After adding keyframes select the "Animation" button then select "Play". You should see your animation playing.
+# Select Menu Item... Edit->Insert Command->Presets->Insert Preset From Current Settings<br /> or Push the "F8" key.
+# After adding keyframes select the "Animation" button then select "Play".<br /> You should see your animation playing.
 
  This will give you the opportunity to choose a name or use the one provided.
  For a NON-KeyFrame preset change the name to whatever you like.
- Leave it as is to add this as a KeyFrame, must be named "KeyFrame.nnn" and it will auto increment as you add new ones.
+ Leave it as is to add this as a KeyFrame, must be named "KeyFrame.nnn"<br /> and it will auto increment as you add new ones.
 
- Must have at least 2 KeyFrames to begin animating so move the camera and add another one.
+ Must have at least 2 KeyFrames to begin animating<br /> so move the camera and add another one.
 
  Suggest starting with only a default Preset.
 
@@ -21,17 +21,16 @@
 |-
 |
 # Select "Progressive" and "Stop" from the rendermode toolbar.
-# Apply KeyFrame.nnn you want to edit as current view (from the Preset selection in the Parameters area)
+# Apply KeyFrame.nnn you want to edit as current view<br /> (from the Preset selection in the Parameters area)
 # Make changes to your view, where you look at, location etc.
-# Press the "F9" key to block mark the current keyframe in the text editor. ("Apply" does this for you)
-# In the menu select "Edit->Insert Command->Presets->Insert Preset From Current Settings" or press the "F8" key.
+# Press the "F9" key to block mark the current keyframe in the text editor.<br /> ("Apply" does this for you)
+# In the menu select "Edit->Insert Command->Presets->Insert Preset From Current Settings"<br /> or press the "F8" key.
 
- You will be shown "KeyFrame.nnn" where nnn is the same number as the currently selected frame.
- New camera coordinates will replace the block marked keyframe.
+ You will be shown "KeyFrame.nnn" where nnn is the same number as the currently selected frame.<br /> New camera coordinates will replace the block marked keyframe.
 
- That is it, done! this is how tutorial 30 was created
+ That is it, done! this is how tutorial 30 was created.
 
- Camera path KeyFrame presets are only saved to a file when you save the GLSL script you create them in.
+ Camera path KeyFrame presets are only saved to a file when you save the GLSL script.
 
  CTRL+S will save the current frag to file with no dialog, overwrites existing file.
 
