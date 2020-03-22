@@ -7,13 +7,17 @@ The icons used are part of the Everaldo: Crystal project.
 Fragmentarium is built using the Qt cross-platform GUI framework. 
 
 Translations by Fractal Forums users:
+
+
 * Russian SCORPION
 * Russian Crist-JRoger
 * German Sabine
 * Dutch Sabine
 
-Contributors, This means almost everyone at FractalForums.com and now FractalForums.org over the last 7 years?
-This list is not complete.
+==Contributors==
+This means almost everyone at FractalForums.com and now FractalForums.org over the last 7 years?
+The list by no means complete...
+
 
 * Syntopia
 * 3Dickulus
