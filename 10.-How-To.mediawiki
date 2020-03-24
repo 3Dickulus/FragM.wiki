@@ -1,5 +1,4 @@
 ===Create a KeyFrame Animation===
-
 {|
 |-
 ! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/30%20-%20Simple%20Keyframe%20Animation.frag 30 - Simple Keyframe Animation.frag]
@@ -1219,4 +1218,77 @@ skybox = cubemap.png
 RefractiveIndex = 1.52
 DerivativeBias = 0
 #endpreset</pre>
+|}
+===Using the Z channel===
+{|
+|-
+! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/ .frag]
+|-
+| Selecting "Depth to Alpha" from the "Post" tab will save RGBZ images when using OpenEXR format that FragM can load and use. The first thing you need to do is render a few for testing.
+|-
+| In your fragment code just add a normal 2D sampler with the .exr image as the filename.
+<pre>uniform sampler2D tex; file[/path/to/file/name.exr]</pre>
+|-
+| if the texture files are placed in the same folder as the fragment code that uses them the full path is not required, just the filename will do.
+|-
+| By defining '''providesColor''' the raytracer is told to call the user defined function, '''baseColor()''' for surface coloring. In this case returning the RGB part of the RGBZ texture.
+|-
+| Source code
+|-
+| <pre>// Write fragment code here...
+
+#define providesColor
+#include "MathUtils.frag"
+#include "DE-Raytracer.frag" 
+
+#group RGBZTexture
+
+uniform vec4 v4; slider[(0,0,0,0),(1,1,1,1),(1,1,1,1)]
+
+uniform sampler2D tex; file[test-channels.exr]
+
+float scale = 16./9.; // texture aspect ratio
+
+// return the color from the texture
+vec3 baseColor(vec3 p, vec3 q) {
+	return texture2D(tex,vec2((p.x/scale),p.y)).rgb;
+}
+
+// udQuad from http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
+// Quad - exact
+float udQuad( vec3 p, vec3 a, vec3 b, vec3 c, vec3 d )
+{
+    vec3 ba = b - a; vec3 pa = p - a;
+    vec3 cb = c - b; vec3 pb = p - b;
+    vec3 dc = d - c; vec3 pc = p - c;
+    vec3 ad = a - d; vec3 pd = p - d;
+    vec3 nor = cross( ba, ad );
+
+    return sqrt(
+    (sign(dot(cross(ba,nor),pa)) +
+     sign(dot(cross(cb,nor),pb)) +
+     sign(dot(cross(dc,nor),pc)) +
+     sign(dot(cross(ad,nor),pd))<3.0)
+     ?
+     min( min( min(
+     dot2(ba*clamp(dot(ba,pa)/dot2(ba),0.0,1.0)-pa),
+     dot2(cb*clamp(dot(cb,pb)/dot2(cb),0.0,1.0)-pb) ),
+     dot2(dc*clamp(dot(dc,pc)/dot2(dc),0.0,1.0)-pc) ),
+     dot2(ad*clamp(dot(ad,pd)/dot2(ad),0.0,1.0)-pd) )
+     :
+     dot(nor,pa)*dot(nor,pa)/dot2(nor) );
+}
+
+// distort the quad surface with the A channel from texture
+float DE(vec3 pos) {
+
+   pos.z+= v4.w*texture2D(tex,vec2((pos.x/scale),pos.y)).a;
+   pos*=v4.xyz;
+
+   return udQuad( pos,	vec3(0,0,1),
+			vec3(0,1,1),
+			vec3(scale,1,1),
+			vec3(scale,0,1) );
+}
+</pre>
 |}
