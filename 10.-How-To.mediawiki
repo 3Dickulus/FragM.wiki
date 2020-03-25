@@ -1233,6 +1233,8 @@ DerivativeBias = 0
 |-
 | By defining '''providesColor''' the raytracer is told to call the user defined function, '''baseColor()''' for surface coloring. In this case returning the RGB part of the RGBZ texture.
 |-
+| In the DE() function the Z channel (.a) is used to distort the quad surface.
+|-
 | Source code
 |-
 | <pre>// Write fragment code here...
@@ -1279,7 +1281,7 @@ float udQuad( vec3 p, vec3 a, vec3 b, vec3 c, vec3 d )
      dot(nor,pa)*dot(nor,pa)/dot2(nor) );
 }
 
-// distort the quad surface with the A channel from texture
+// distort the quad surface with the Z channel from texture.a
 float DE(vec3 pos) {
 
    pos.z+= v4.w*texture2D(tex,vec2((pos.x/scale),pos.y)).a;
