@@ -3,26 +3,35 @@ Run from the desktop by clicking the icon for the executable file. You can drag 
 
 ==Commandline Usage==
 
-Usage: ./Fragmentarium-2.5.3 [options] [filename.frag]
+Usage: ./Fragmentarium-2.5.5 [options] [filename.frag]
 
 Fragmentarium is a cross-platform IDE for exploring pixel based GPU graphics.
 
 Options:
-  -h, --help                 Displays this help.
-  -v, --version              Displays version information.
-  --verbose                  sets reporting of shader variables to console.
-  --style <style>            sets the application GUI style.
-                             Possible values are
-                             'Breeze','bb10dark','bb10bright','cleanlooks','gtk2
-                             ','cde','motif','plastique','QtCurve','Windows','Fu
-                             sion'.
-  -l, --language <language>  sets the application language.
-                             Possible values are 'en','de','ru','nl'.
-  -s, --script <script>      Fragmentarium script file to load. Must be ".fqs"
-                             filename extention.
+  -h, --help                    Displays this help.
+  -v, --version                 Displays version information.
+  --verbose <bool>              Sets reporting of shader variables and other
+                                things to console.
+  -a, --autorun <bool>          Execute auto-compile-run cycle at program
+                                start.
+  --style <stylename>           Sets the application GUI style.
+                                Possible values are
+                                'Breeze','bb10dark','bb10bright','cleanlooks','g
+                                tk2','cde','motif','plastique','QtCurve','Window
+                                s','Fusion'.
+  --qstylesheet <qss filename>  Sets the application stylesheet. The value must
+                                be a path to a valid .qss file.
+  --editortheme <theme>         Sets the colour theme for the text editor.
+                                Possible values are Default, Dark, Light, Retta
+  -l, --language <language>     sets the application language.
+                                Possible values are 'en','de','ru','nl'.
+  -s, --script <fqs filename>   Fragmentarium script file to load. Must be
+                                ".fqs" filename extention.
+  -c, --compatpatch <bool>      Attempt to allow legacy shaders to run under
+                                modern GL core profile.
 
 Arguments:
-  filename.frag              initial fragment to open.
+  filename.frag                 initial fragment to open.
 
 ==Troubleshooting==
 
