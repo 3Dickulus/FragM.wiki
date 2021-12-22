@@ -1,18 +1,17 @@
 ===Create a KeyFrame Animation===
-
 {|
 |-
 ! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/30%20-%20Simple%20Keyframe%20Animation.frag 30 - Simple Keyframe Animation.frag]
 |-
 | # Select "Progressive" and "Stop" from the rendermode toolbar.
-# Select Menu Item... Edit->Insert Command->Presets->Insert Preset From Current Settings or Push the "F8" key.
-# After adding keyframes select the "Animation" button then select "Play". You should see your animation playing.
+# Select Menu Item... Edit->Insert Command->Presets->Insert Preset From Current Settings<br /> or Push the "F8" key.
+# After adding keyframes select the "Animation" button then select "Play".<br /> You should see your animation playing.
 
  This will give you the opportunity to choose a name or use the one provided.
  For a NON-KeyFrame preset change the name to whatever you like.
- Leave it as is to add this as a KeyFrame, must be named "KeyFrame.nnn" and it will auto increment as you add new ones.
+ Leave it as is to add this as a KeyFrame, must be named "KeyFrame.nnn"<br /> and it will auto increment as you add new ones.
 
- Must have at least 2 KeyFrames to begin animating so move the camera and add another one.
+ Must have at least 2 KeyFrames to begin animating<br /> so move the camera and add another one.
 
  Suggest starting with only a default Preset.
 
@@ -21,17 +20,14 @@
 |-
 |
 # Select "Progressive" and "Stop" from the rendermode toolbar.
-# Apply KeyFrame.nnn you want to edit as current view (from the Preset selection in the Parameters area)
+# Apply KeyFrame.nnn you want to edit as current view<br /> (from the Preset selection in the Parameters area)
 # Make changes to your view, where you look at, location etc.
-# Press the "F9" key to block mark the current keyframe in the text editor. ("Apply" does this for you)
-# In the menu select "Edit->Insert Command->Presets->Insert Preset From Current Settings" or press the "F8" key.
+# Press the "F9" key to block mark the current keyframe in the text editor.<br /> ("Apply" does this for you)
+# In the menu select "Edit->Insert Command->Presets->Insert Preset From Current Settings"<br /> or press the "F8" key.
 
- You will be shown "KeyFrame.nnn" where nnn is the same number as the currently selected frame.
- New camera coordinates will replace the block marked keyframe.
+ You will be shown "KeyFrame.nnn" where nnn is the same number as the currently<br /> selected frame. New camera coordinates will replace the block marked keyframe.
 
- That is it, done! this is how tutorial 30 was created
-
- Camera path KeyFrame presets are only saved to a file when you save the GLSL script you create them in.
+ That is it, done! this is how tutorial 30 was created.
 
  CTRL+S will save the current frag to file with no dialog, overwrites existing file.
 
@@ -85,8 +81,8 @@ void init() {
 	 rot = rotationMatrix3(normalize(RotVector), RotAngle);
 }
 
-// This is my power function, based on the standard spherical coordinates as defined here:
-// http://en.wikipedia.org/wiki/Spherical_coordinate_system
+// This is my power function, based on the standard spherical coordinates
+// as defined here http://en.wikipedia.org/wiki/Spherical_coordinate_system
 //
 // It seems to be similar to the one Quilez uses:
 // http://www.iquilezles.org/www/articles/mandelbulb/mandelbulb.htm
@@ -274,12 +270,10 @@ Up = 0.0484982,0.797152,0.601827
 {|
 ! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/31%20-%20Simple%20Focal%20Plane%20Tracking%20Target.frag 31 - Simple Focal Plane Tracking Target.frag]
 |-
-| Add this line to your frag code, preferably in the "Camera" group if the AutoFocus widget doesn't already exist...
+| Add this line to your frag code, preferably in the "Camera" group<br /> if the AutoFocus widget doesn't already exist...
  uniform bool AutoFocus; checkbox[false]
 
-Now you can enable/disable focal plane target tracking, the focal plane default maximum distance is 5,
-
-if you need more than that open the .frag file that contains the "FocalPlane" widget and edit the maximum...
+Now you can enable/disable focal plane target tracking, the focal plane<br /> default maximum distance is 5, if you need more than that open the .frag file<br /> that contains the "FocalPlane" widget and edit the maximum...
 
  uniform float FocalPlane; slider[0,1,5]
 
@@ -287,9 +281,9 @@ to what ever you need like...
 
  uniform float FocalPlane; slider[0,1,50]
 
-Keep in mind that the target floats around at some distance from the camera, dynamically adjusted (sometimes a lot) as you navigate, it is generally beyond what you are looking at and will need to be set before you create a keyframe or they will need to be adjusted by hand in the keyframe presets.
+Keep in mind that the target floats around at some distance from the camera,<br /> dynamically adjusted (sometimes a lot) as you navigate, it is generally beyond<br /> what you are looking at and will need to be set before you create a keyframe or<br /> they will need to be adjusted by hand in the keyframe presets.
 
- NOTE:Mid Mouse Button Click on the fractal object should set the target at the surface of the fractal where you click.
+ NOTE:Mid Mouse Button Click on the fractal object should set the target<br /> at the surface of the fractal where you click.
 
 |-
 | Source code
@@ -342,8 +336,8 @@ void init() {
 	 rot = rotationMatrix3(normalize(RotVector), RotAngle);
 }
 
-// This is my power function, based on the standard spherical coordinates as defined here:
-// http://en.wikipedia.org/wiki/Spherical_coordinate_system
+// This is my power function, based on the standard spherical coordinates
+// as defined here http://en.wikipedia.org/wiki/Spherical_coordinate_system
 //
 // It seems to be similar to the one Quilez uses:
 // http://www.iquilezles.org/www/articles/mandelbulb/mandelbulb.htm
@@ -584,45 +578,45 @@ Up = 0,1,0
 |-
 |
 <p>
-Easing curve settings can be saved by using "Range" in the preset name like "#preset Range-100-200", the frame numbers have no impact on the easing curve values and are ignored, they are so the human can be reminded of what this range covers, allows for unique names like "Range-fogIn" "Range-fogOut" etc., only active easing curves will be saved, these ranges can also be applied via fqScript eg: applyPresetByName("Range-fogIn")
+Easing curve settings can be saved by using "Range" in the preset name like<br /> "#preset Range-100-200", the frame numbers have no impact on the easing curve<br /> values and are ignored, they are so the human can be reminded of what this range<br /> covers, allows for unique names like "Range-fogIn" "Range-fogOut" etc., only active<br /> easing curves will be saved, these ranges can also be applied via fqScript<br /> eg: applyPresetByName("Range-fogIn")
 </p>
-These can be placed in the "Default" preset so that when a frag is loaded from cmdline eg:remote machine, they will be active immediately. They might look like this...
+These can be placed in the "Default" preset so that when a frag is loaded from cmdline<br /> eg:remote machine, they will be active immediately. They might look like this...
 
  Cycles1:CosineCurve:44:1:24:1:240:0.3:1:1.7:1:0
  Power1:SineCurve:43:1:6:20:220:0.3:1:1.7:1:0
  RotAngle1:OutInBack:36:0:360:40:200:0.3:1:1.7:1:0
 
-Variable names are suffixed with their slider number, so each vec slider can have an easing curve setting.<br>
-The items on each line are used as follows...
+Variable names are suffixed with their slider number, so each vec slider can have an<br /> easing curve setting. The items on each line are used as follows...
 
  [Variable Name]:[Ease Name]:[Ease Type]:[start frame]:[end frame]:[begin parameter value]:[end parameter value]:[period]:[amplitude]:[overshoot]:[loops]:[pong]
 
-yes yes a lot of silly things to remember but fortunately there's a nice little GUI for all that :)<br>
-<br>
+yes yes a lot of silly things to remember but fortunately there's a nice GUI for all that :)<br /><br />
+
 # load tutorial 32
 # Select the "Mandelbulb" tab
 # Select the "Power" slider
 # Push "F7" key (or menu item "Edit->Add Easing Curve")
 # Change some settings
 # Select OK that is it, done!
-<br>
-Frames before start frame will use start value until start frame is reached.<br>
-Frames after finish frame will use finish value until end of animation is reached.<br>
-These become active when the animation is playing.<br>
-<br>
-When you do this to a variable that already has a curve you will be prompted "Apply" "Discard" "Cancel"<br>
-<br>
-"Apply" will change these settings for this variable (like it, keep it)<br>
-"Discard" will delete the settings for this variable (clean up, no animating)<br>
-"Cancel" does nothing<br>
-<br>
+
+
+Frames before start frame will use start value until start frame is reached.<br />
+Frames after finish frame will use finish value until end of animation is reached.<br />
+These become active when the animation is playing.<br />
+<br />
+When you do this to a variable that already has a curve you will be prompted...<br />
+<br />
+"Apply" will change these settings for this variable (like it, keep it)<br />
+"Discard" will delete the settings for this variable (clean up, no animating)<br />
+"Cancel" does nothing<br />
+<br />
 This only saves the changes internally, if you like the result then<br>
-<br>
+<br />
 # you need to save parameters file or
 # add a new preset with a new name and save the GLSL script or
-# render a highres or anim to create "frag-name_Files" folder. This will have all of your easing curve settings in a single default preset.<br>
-<br>
-Easing curve settings should all be in one named (not keyframe) preset.<br>
+# render a highres or anim to create "frag-name_Files" folder.<br /> This will have all of your easing curve settings in a single default preset.
+<br />
+Easing curve settings should all be in one named (not keyframe) preset.<br />
 
 |-
 | Source code
@@ -666,8 +660,8 @@ void init() {
 	rot = rotationMatrix3(normalize(RotVector), RotAngle);
 }
 
-// This is my power function, based on the standard spherical coordinates as defined here:
-// http://en.wikipedia.org/wiki/Spherical_coordinate_system
+// This is my power function, based on the standard spherical coordinates
+// as defined here http://en.wikipedia.org/wiki/Spherical_coordinate_system
 //
 // It seems to be similar to the one Quilez uses:
 // http://www.iquilezles.org/www/articles/mandelbulb/mandelbulb.htm
@@ -1224,4 +1218,79 @@ skybox = cubemap.png
 RefractiveIndex = 1.52
 DerivativeBias = 0
 #endpreset</pre>
+|}
+===Using the Z channel===
+{|
+|-
+! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/ .frag]
+|-
+| Selecting "Depth to Alpha" from the "Post" tab will save RGBZ images when using OpenEXR format that FragM can load and use. The first thing you need to do is render a few for testing.
+|-
+| In your fragment code just add a normal 2D sampler with the .exr image as the filename.
+<pre>uniform sampler2D tex; file[/path/to/file/name.exr]</pre>
+|-
+| if the texture files are placed in the same folder as the fragment code that uses them the full path is not required, just the filename will do.
+|-
+| By defining '''providesColor''' the raytracer is told to call the user defined function, '''baseColor()''' for surface coloring. In this case returning the RGB part of the RGBZ texture.
+|-
+| In the DE() function the Z channel (.a) is used to distort the quad surface.
+|-
+| Source code
+|-
+| <pre>// Write fragment code here...
+
+#define providesColor
+#include "MathUtils.frag"
+#include "DE-Raytracer.frag" 
+
+#group RGBZTexture
+
+uniform vec4 v4; slider[(0,0,0,0),(1,1,1,1),(1,1,1,1)]
+
+uniform sampler2D tex; file[test-channels.exr]
+
+float scale = 16./9.; // texture aspect ratio
+
+// return the color from the texture
+vec3 baseColor(vec3 p, vec3 q) {
+	return texture2D(tex,vec2((p.x/scale),p.y)).rgb;
+}
+
+// udQuad from http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
+// Quad - exact
+float udQuad( vec3 p, vec3 a, vec3 b, vec3 c, vec3 d )
+{
+    vec3 ba = b - a; vec3 pa = p - a;
+    vec3 cb = c - b; vec3 pb = p - b;
+    vec3 dc = d - c; vec3 pc = p - c;
+    vec3 ad = a - d; vec3 pd = p - d;
+    vec3 nor = cross( ba, ad );
+
+    return sqrt(
+    (sign(dot(cross(ba,nor),pa)) +
+     sign(dot(cross(cb,nor),pb)) +
+     sign(dot(cross(dc,nor),pc)) +
+     sign(dot(cross(ad,nor),pd))<3.0)
+     ?
+     min( min( min(
+     dot2(ba*clamp(dot(ba,pa)/dot2(ba),0.0,1.0)-pa),
+     dot2(cb*clamp(dot(cb,pb)/dot2(cb),0.0,1.0)-pb) ),
+     dot2(dc*clamp(dot(dc,pc)/dot2(dc),0.0,1.0)-pc) ),
+     dot2(ad*clamp(dot(ad,pd)/dot2(ad),0.0,1.0)-pd) )
+     :
+     dot(nor,pa)*dot(nor,pa)/dot2(nor) );
+}
+
+// distort the quad surface with the Z channel from texture.a
+float DE(vec3 pos) {
+
+   pos.z+= v4.w*texture2D(tex,vec2((pos.x/scale),pos.y)).a;
+   pos*=v4.xyz;
+
+   return udQuad( pos,	vec3(0,0,1),
+			vec3(0,1,1),
+			vec3(scale,1,1),
+			vec3(scale,0,1) );
+}
+</pre>
 |}
