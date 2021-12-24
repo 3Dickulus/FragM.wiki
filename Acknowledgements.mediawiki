@@ -15,7 +15,7 @@ Translations by Fractal Forums users:
 * Dutch Sabine
 
 ==Contributors==
-This means almost everyone at FractalForums.com and now FractalForums.org over the last 7 years?
+This means almost everyone at FractalForums.com and now FractalForums.org since 2013!
 The list by no means complete...
 
 
@@ -59,6 +59,5 @@ The list by no means complete...
 ** [http://www.fractalforums.com/fragmentarium-gallery/ FF gallery]
 * [https://www.flickr.com/groups/fragmentarium/ flicker group]
 * deviantart 
-** [https://www.deviantart.com/browse/all/?section=&global=1&q=fragmentarium deviantart search]
+** [https://www.deviantart.com/search?q=fragmentarium deviantart search]
 ** [https://fragmentarium.deviantart.com/  Fragmentarium deviantart group]
-* [https://en.wikibooks.org/wiki/Fractals/fragmentarium Fragmentarium on wikibooks]
