@@ -1,7 +1,7 @@
 ===Create a KeyFrame Animation===
 {|
 |-
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/30%20-%20Simple%20Keyframe%20Animation.frag 30 - Simple Keyframe Animation.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/30%20-%20Simple%20Keyframe%20Animation.frag 30 - Simple Keyframe Animation.frag]
 |-
 | # Select "Progressive" and "Stop" from the rendermode toolbar.
 # Select Menu Item... Edit->Insert Command->Presets->Insert Preset From Current Settings<br /> or Push the "F8" key.
@@ -268,7 +268,7 @@ Up = 0.0484982,0.797152,0.601827
 |}
 ===Enable Auto Focus===
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/31%20-%20Simple%20Focal%20Plane%20Tracking%20Target.frag 31 - Simple Focal Plane Tracking Target.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/31%20-%20Simple%20Focal%20Plane%20Tracking%20Target.frag 31 - Simple Focal Plane Tracking Target.frag]
 |-
 | Add this line to your frag code, preferably in the "Camera" group<br /> if the AutoFocus widget doesn't already exist...
  uniform bool AutoFocus; checkbox[false]
@@ -574,7 +574,7 @@ Up = 0,1,0
 
 {|
 |-
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/32%20-%20Simple%20Multi-Parameter%20Easing%20Animation.frag 32 - Simple Multi-Parameter Easing Animation.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/32%20-%20Simple%20Multi-Parameter%20Easing%20Animation.frag 32 - Simple Multi-Parameter Easing Animation.frag]
 |-
 |
 <p>
@@ -826,7 +826,7 @@ Up = 0,1,0
 ===Using a Cube Sampler===
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/33%20-%20Simple%20Skybox.frag 33 - Simple Skybox.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/33%20-%20Simple%20Skybox.frag 33 - Simple Skybox.frag]
 |-
 | <pre>#info Mandelbulb Distance Estimator
 #define providesInit
@@ -1222,7 +1222,7 @@ DerivativeBias = 0
 ===Using the Z channel===
 {|
 |-
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/ .frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/tree/master/Tutorials no frag yet]
 |-
 | Selecting "Depth to Alpha" from the "Post" tab will save RGBZ images when using OpenEXR format that FragM can load and use. The first thing you need to do is render a few for testing.
 |-
