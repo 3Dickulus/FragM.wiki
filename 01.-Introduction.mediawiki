@@ -5,4 +5,3 @@ Fragmentarium comes in a few different flavors. The major differences are...
 *Version 2.5.+ is a move toward modernization and GL v4+ features
 ---------------------------------------------
 
-[https://en.wikibooks.org/wiki/Fractals/fragmentarium You can find the unofficial wiki here]
