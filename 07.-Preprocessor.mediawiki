@@ -1,10 +1,10 @@
-(from syntopia.github.io)
-Fragmentarium adds a few additional preprocessor commands.
+
+== Fragmentarium adds a few additional preprocessor commands. ==
 
 
  #include "some.frag"
 Simply includes the referenced file. If the filename is a relative filename, Fragmentarium first searches for the file relative to the location of the current executing file (if it is saved), otherwise the paths specified in the 'include path' preference are searched.
-
+== ==
 
  #camera 3D
 Tells Fragmentarium to setup a 3D camera model, making it possible to adjust the camera using the mouse on the canvas.
