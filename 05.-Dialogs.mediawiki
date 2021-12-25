@@ -11,7 +11,7 @@
 |-
 | '''Video Encoding''' : To setup mencoder or ffmpeg, some example options files are in the Misc folder. || [[Video_Encoding_Dialog.png|Video Encoding Dialog]]
 |-
-| '''Gradient Editor''' : Opens when a GIMP gradient file is loaded. Generates foreground and background GLSL code. || [[GradientEditor.png|GIMP Gradient Dialog]]
+| '''Gradient Editor''' : Opens when a GIMP gradient file is loaded. Generates foreground and background GLSL code. || [[GradientEditorDialog.png|GIMP Gradient Dialog]]
 |-
 | '''Assembler dump''' : For viewing shader assembly language. || [[Assembler_Dump.png|View assembler dump.]]
 |}
