@@ -195,50 +195,50 @@ Fragmentarium can be controlled via scripting commands available in '''fqs'''cri
 ; void initKeyFrameControl()
 : Initializes keyframes from fragment.
 ----
-    
+
 ; void selectPreset()
 : Block marks the indicated preset text in the editor.
 ----
-    
+
 ; void callRedraw()
 : Redraws GL area.
 ----
-    
+
 ; void documentWasModified()
 : Sets text editor status.
 ----
-    
+
 ; void closeTab ( int )
 : Closes the currently active tab.
 ----
-    
+
 ; int getTileAVG()
 : Returns the average render time for 1 tile in milliseconds.
 ----
-    
+
 ; int getRenderAVG()
 :  Returns the average render time for 1 frame in milliseconds.
 ----
-    
+
 ; void dumpShaderAsm()
 : Opens a dialog with assembler output if the hardware supports this feature.
 ----
-    
+
 ; void loadErrorSourceFile( String fileName, int LineNumber )
 : If the file is already loaded then jump to line else load the file and jump to line 
 ----
-    
+
 ; String getVersion()
 : Returns the full version as a string.
 ----
-    
+
 ; String getPresetNames ( bool keyframesORpresets = false )
 : Returns all preset names (default) or keyframe names.
 ----
-    
+
 ; void scriptExitProgram ( int x = 0 )
 : Exits the program with the given error code.
 
-    
+
 =Note:=
 All commands must be prefixed with '''app.''' when used in fqScripts as in app.setFrame(2360)
