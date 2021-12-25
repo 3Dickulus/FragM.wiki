@@ -6,15 +6,19 @@ Fragmentarium can be controlled via scripting commands available in '''fqs'''cri
     void setDefault()
 Applies the Default preset for the current tab.
 
+
     void applyPresetByName(String);
 Applies the named preset if it exists in the preset list.
+
 
     void loadFragFile(String);
 Opens a new editor tab, loads the named fragment file, initializes default preset, initializes keyframes and easing curves if the file contains these settings.
 
+
     bool initializeFragment();
 Returns success or fail.
 Must be called after altering a locked variable before rendering an image.
+
 
     void setAutoLoad ( bool )
 Sets reloading of fragment source if the file has been changed by an external editor.
@@ -24,87 +28,114 @@ Sets reloading of fragment source if the file has been changed by an external ed
     void saveParameters ( QString fileName );
 Save the current settings as fileName, this should be in the form of fileName.parameters.
 
+
     void loadParameters ( QString fileName );
 Reads the settings from fileName and applies them to the current fragment, this should be in the form of fileName.parameters.
+
 
     void setParameter(String);
 Set a parameter from String in the form of "parameter = value" also accepts parameter file formatted string (multiple parameters where each line is terminated with "\n").
 
+
     void setParameter(String, bool);
 Sets a boolean parameter where String is the parameter name and bool is TRUE or FALSE.
+
 
     void setParameter(String, int);
 Sets an integer parameter where String is the parameter name and int is any integer.
 
+
     void setParameter(String, x);
 Sets a float parameter where String is the parameter name and x is any floating point number.
+
 
     void setParameter(String, x, y);
 Sets a float2 parameter where String is the parameter name and x,y are any floating point numbers.
 
+
     void setParameter(String, x, y, z);
 Sets a float3 parameter where String is the parameter name and x,y,z are any floating point numbers.
+
 
     void setParameter(String, x, y, z, w);
 Sets a float4 parameter where String is the parameter name and x,y,z,w are any floating point numbers.
 
+
     String getParameter(String);
 Returns a string representing the value(s) for the named parameter, user must parse this into usable values.
+
 
     float getParameter1f ( QString name )
 Returns a floating point value from the named uniform.
 
+
     glm::vec2 getParameter2f ( QString name )
 Returns a floating point vec2 value from the named uniform.
+
 
     glm::vec3 getParameter3f ( QString name )
 Returns a floating point vec3 value from the named uniform.
 
+
     glm::vec4 getParameter4f ( QString name )
 Returns a floating point vec4 value from the named uniform.
+
 
 ==Hires image and animation dialog commands==
 
     void setAnimationLength(int);
 Sets the total animation duration in seconds.
 
+
     void setTileWidth(int);
     void setTileHeight(int);
 Sets the tile width and height.
 
+
     void setTileMax(int);
 Sets the number of row and column tiles, this value squared = total tiles.
+
 
     void setSubFrames(int);
 Sets the number of frames to accumulate.
 
+
     void setOutputBaseFileName(String);
 Sets the filename for saved image, if script has total control this must be set by the script for every frame, if animation is using frag file settings, keyframes etc., then this only needs to be set once to basename and Fragmentarium will add an index padded to 5 digits.
+
 
     void setFps(int);
 Sets the frames per second for rendering.
 
+
     void setStartFrame(int);
 Sets the start frame number for rendering a range of frames.
 
+
     void setEndFrame(int);
 Sets the end frame number for rendering a range of frames.
+
 
     void setAnimation(bool);
 FALSE sets animation to script control exclusively.
 TRUE enables control from keyframes and easing curves.
 
+
     void setPreview(bool);
 TRUE will preview frames in a window on the desktop instead of saving image files. if a Preview is already being displayed it will be closed and a new one will open. Warning:Requires used interaction to close the last or only one.
+
 
     void savePreview();
 Saves the current preview. Warning: Opens the file save dialog, requires user input.
 
+
     void setAutoSave ( bool )
 Save fragment source and support files. The same as enabling this checkbox in the Hires image and animation dialog.
 
+
     void setUniqueID ( bool )
 Adds autoincremented index to fragment source file and folder. The same as enabling this checkbox in the Hires image and animation dialog.
+
 
 ==Control commands==
 
@@ -112,63 +143,87 @@ Adds autoincremented index to fragment source file and folder. The same as enabl
 Returns FALSE when the user selects the [Stop] button in the script editor.
 For user implemented test in script to break out of the script control loop.
 
+
     void stopScript();
 For user implemented test in script to break out of the script control loop or error like file not found, initialization fail etc.
+
 
     void tileBasedRender();
 Begins rendering the current frame or range of frames applying the current state for keyframes and active easing settings.
 
+
     void setFrame(int);
 Sets the timiline current frame number to this position.
+
 
     int getFrame();
 Returns the current timeline position as frame number.
 
+
     void rewind();
 Same as selecting the Rewind button in the main GUI.
+
 
     void play();
 Same as selecting the Play button in the main GUI.
 
+
     void stop();
 Same as selecting the Stop button in the main GUI.
+
 
 ==Misc==
 
     QString currentFileName()
 Returns the full path to the currently active fragment file
 
+
     QString currentFragmentName()
 Returns only the frag name, no path and no .frag suffix
+
 
     void addKeyFrame ( QStringList );
 Adds a keyframe. The contents of this list is expected to be the same as if you block marked and copied the settings from a keyframe in the editor.
 
+
     void clearKeyFrames();
+
 
     void initKeyFrameControl();
 
+    
     void selectPreset();
 
+    
     void callRedraw();
 
+    
     void documentWasModified();
 
+    
     void closeTab ( int );
 
+    
     int getTileAVG()
 
+    
     int getRenderAVG()
 
+    
     void dumpShaderAsm();
 
+    
     void loadErrorSourceFile(QString, int);
 
+    
     QString getVersion()
 
+    
     QString getPresetNames ( bool keyframesORpresets = false );
+    
     
     void scriptExitProgram ( int x = 0 )
 
+    
 =Note:=
 All commands must be prefixed with '''app.''' when used in fqScripts as in app.setFrame(2360)
