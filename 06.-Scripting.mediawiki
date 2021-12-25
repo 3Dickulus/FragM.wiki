@@ -7,62 +7,61 @@ Fragmentarium can be controlled via scripting commands available in '''fqs'''cri
 : Applies the Default preset for the current tab.
 ----
 
-; void applyPresetByName(String name);
+; void applyPresetByName(String name)
 : Applies the named preset if it exists in the preset list.
 ----
 
-; void loadFragFile(String fileName);
+; void loadFragFile(String fileName)
 : Opens a new editor tab, loads the named fragment file, initializes default preset, initializes keyframes and easing curves if the file contains these settings.
 ----
 
-; bool initializeFragment();
-: Returns success or fail.
-: Must be called after altering a locked variable before rendering an image.
+; bool initializeFragment()
+: Returns success or fail. Must be called after altering a locked variable before rendering an image.
 ----
 
 ; void setAutoLoad ( bool )
 : Sets reloading of fragment source if the file has been changed by an external editor.
-----
+
 
 ==Parameter commands==
 
-; void saveParameters ( String fileName );
-: Save the current settings as fileName, this should be in the form of fileName.parameters.
+; void saveParameters ( String fileName )
+: Save the current settings as fileName, this should be in the form of ''fileName.parameters''.
 ----
 
-; void loadParameters ( String fileName );
-: Reads the settings from fileName and applies them to the current fragment, this should be in the form of fileName.parameters.
+; void loadParameters ( String fileName )
+: Reads the settings from fileName and applies them to the current fragment, this should be in the form of ''fileName.parameters''.
 ----
 
-; void setParameter(String data );
+; void setParameter( String data )
 : Set a parameter from String in the form of "parameter = value" also accepts parameter file formatted string (multiple parameters where each line is terminated with "\n").
 ----
 
-; void setParameter(String, bool);
+; void setParameter( String, bool)
 : Sets a boolean parameter where String is the parameter name and bool is TRUE or FALSE.
 ----
 
-; void setParameter(String, int);
+; void setParameter( String, int )
 : Sets an integer parameter where String is the parameter name and int is any integer.
 ----
 
-; void setParameter(String, x);
+; void setParameter( String, x )
 : Sets a float parameter where String is the parameter name and x is any floating point number.
 ----
 
-; void setParameter(String, x, y);
+; void setParameter( String, x, y )
 : Sets a float2 parameter where String is the parameter name and x,y are any floating point numbers.
 ----
 
-; void setParameter(String, x, y, z);
+; void setParameter( String, x, y, z )
 : Sets a float3 parameter where String is the parameter name and x,y,z are any floating point numbers.
 ----
 
-; void setParameter(String, x, y, z, w);
+; void setParameter( String, x, y, z, w )
 : Sets a float4 parameter where String is the parameter name and x,y,z,w are any floating point numbers.
 ----
 
-; String getParameter(String);
+; String getParameter( String )
 : Returns a string representing the value(s) for the named parameter, user must parse this into usable values.
 ----
 
@@ -80,56 +79,56 @@ Fragmentarium can be controlled via scripting commands available in '''fqs'''cri
 
 ; vec4 getParameter4f ( String name )
 : Returns a floating point vec4 value from the named uniform.
-----
+
 
 ==Hires image and animation dialog commands==
 
-; void setAnimationLength(int);
+; void setAnimationLength( int )
 : Sets the total animation duration in seconds.
 ----
 
-; void setTileWidth(int);
+; void setTileWidth( int )
 : Sets the tile width.
 ----
 
-; void setTileHeight(int);
+; void setTileHeight( int )
 : Sets the tile height.
 ----
 
-; void setTileMax(int);
+; void setTileMax(int)
 : Sets the number of row and column tiles, this value squared = total tiles.
 ----
 
-; void setSubFrames(int);
+; void setSubFrames( int )
 : Sets the number of frames to accumulate.
 ----
 
-; void setOutputBaseFileName(String);
+; void setOutputBaseFileName( String )
 : Sets the filename for saved image, if script has total control this must be set by the script for every frame, if animation is using frag file settings, keyframes etc., then this only needs to be set once to basename and Fragmentarium will add an index padded to 5 digits.
 ----
 
-; void setFps(int);
+; void setFps( int )
 : Sets the frames per second for rendering.
 ----
 
-; void setStartFrame(int);
+; void setStartFrame( int )
 : Sets the start frame number for rendering a range of frames.
 ----
 
-; void setEndFrame(int);
+; void setEndFrame( int )
 : Sets the end frame number for rendering a range of frames.
 ----
 
-; void setAnimation(bool);
+; void setAnimation( bool )
 : FALSE sets animation to script control exclusively.
 : TRUE enables control from keyframes and easing curves.
 ----
 
-; void setPreview(bool);
+; void setPreview( bool )
 : TRUE will preview frames in a window on the desktop instead of saving image files. if a Preview is already being displayed it will be closed and a new one will open. Warning:Requires used interaction to close the last or only one.
 ----
 
-; void savePreview();
+; void savePreview()
 : Saves the current preview. Warning: Opens the file save dialog, requires user input.
 ----
 
@@ -139,42 +138,41 @@ Fragmentarium can be controlled via scripting commands available in '''fqs'''cri
 
 ; void setUniqueID ( bool )
 : Adds autoincremented index to fragment source file and folder. The same as enabling this checkbox in the Hires image and animation dialog.
-----
+
 
 ==Control commands==
 
-; bool scriptRunning();
-: Returns FALSE when the user selects the [Stop] button in the script editor.
-: For user implemented test in script to break out of the script control loop.
+; bool scriptRunning()
+: Returns FALSE when the user selects the [Stop] button in the script editor. For user implemented test in script to break out of the script control loop.
 ----
 
-; void stopScript();
+; void stopScript()
 : For user implemented test in script to break out of the script control loop or error like file not found, initialization fail etc.
 ----
 
-; void tileBasedRender();
+; void tileBasedRender()
 : Begins rendering the current frame or range of frames applying the current state for keyframes and active easing settings.
 ----
 
-; void setFrame(int);
+; void setFrame(int)
 : Sets the timiline current frame number to this position.
 ----
 
-; int getFrame();
+; int getFrame()
 : Returns the current timeline position as frame number.
 ----
 
-; void rewind();
+; void rewind()
 : Same as selecting the Rewind button in the main GUI.
 ----
 
-; void play();
+; void play()
 : Same as selecting the Play button in the main GUI.
 ----
 
-; void stop();
+; void stop()
 : Same as selecting the Stop button in the main GUI.
-----
+
 
 ==Misc==
 
@@ -186,31 +184,31 @@ Fragmentarium can be controlled via scripting commands available in '''fqs'''cri
 : Returns only the frag name, no path and no .frag suffix.
 ----
 
-; void addKeyFrame ( StringList );
+; void addKeyFrame ( StringList )
 : Adds a keyframe. The contents of this list is expected to be the same as if you block marked and copied the settings from a keyframe in the editor.
 ----
 
-; void clearKeyFrames();
-: Resets keyframe status to '''''none'''''.
+; void clearKeyFrames()
+: Resets keyframe status to ''none''.
 ----
 
-; void initKeyFrameControl();
-: Initializes keyframes.
+; void initKeyFrameControl()
+: Initializes keyframes from fragment.
 ----
     
-; void selectPreset();
+; void selectPreset()
 : Block marks the indicated preset text in the editor.
 ----
     
-; void callRedraw();
+; void callRedraw()
 : Redraws GL area.
 ----
     
-; void documentWasModified();
+; void documentWasModified()
 : Sets text editor status.
 ----
     
-; void closeTab ( int );
+; void closeTab ( int )
 : Closes the currently active tab.
 ----
     
@@ -222,11 +220,11 @@ Fragmentarium can be controlled via scripting commands available in '''fqs'''cri
 :  Returns the average render time for 1 frame in milliseconds.
 ----
     
-; void dumpShaderAsm();
+; void dumpShaderAsm()
 : Opens a dialog with assembler output if the hardware supports this feature.
 ----
     
-; void loadErrorSourceFile(String fileName, int LineNumber);
+; void loadErrorSourceFile( String fileName, int LineNumber )
 : If the file is already loaded then jump to line else load the file and jump to line 
 ----
     
@@ -234,13 +232,13 @@ Fragmentarium can be controlled via scripting commands available in '''fqs'''cri
 : Returns the full version as a string.
 ----
     
-; String getPresetNames ( bool keyframesORpresets = false );
-: Returns all preset neame or keyframe names.
+; String getPresetNames ( bool keyframesORpresets = false )
+: Returns all preset names (default) or keyframe names.
 ----
     
 ; void scriptExitProgram ( int x = 0 )
 : Exits the program with the given error code.
-----
+
     
 =Note:=
 All commands must be prefixed with '''app.''' when used in fqScripts as in app.setFrame(2360)
