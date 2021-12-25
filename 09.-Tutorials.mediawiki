@@ -1,6 +1,6 @@
 =Tutorials=
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/00%20-%20Simple%202D%20system.frag 00 - Simple 2D system.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/00%20-%20Simple%202D%20system.frag 00 - Simple 2D system.frag]
 |-
 | <pre>#include "2D.frag"
 
@@ -20,7 +20,7 @@ vec3 color(vec2 c) {
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/01%20-%20Simple%202D%20Escape%20Time%20Fractal.frag 01 - Simple 2D Escape Time Fractal.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/01%20-%20Simple%202D%20Escape%20Time%20Fractal.frag 01 - Simple 2D Escape Time Fractal.frag]
 |-
 | <pre>#include "2DJulia.frag"
 #include "Complex.frag"
@@ -44,7 +44,7 @@ vec2 formula(vec2 z, vec2 offset) {
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/02%20-%20User%20Variables%20and%20Presets.frag 02 - User Variables and Presets.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/02%20-%20User%20Variables%20and%20Presets.frag 02 - User Variables and Presets.frag]
 |-
 | <pre>#include "2D.frag"
 
@@ -106,7 +106,7 @@ Y = 6.3359
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/03%20-%20Dynamic%20Systems.frag 03 - Dynamic Systems.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/03%20-%20Dynamic%20Systems.frag 03 - Dynamic Systems.frag]
 |-
 | <pre>#include "2D.frag"
 
@@ -143,7 +143,7 @@ Y = 3.0534
 {|
 ! 04 - Textures.frag
 |-
-| [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/04%20-%20Textures.frag 04 - Textures.frag]
+| [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/04%20-%20Textures.frag 04 - Textures.frag]
 |-
 | <pre>#include "2D.frag"
 
@@ -206,7 +206,7 @@ step = 0.0041
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/10%20-%20Simple%20Distance%20Estimated%203D%20system.frag 10 - Simple Distance Estimated 3D system.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/10%20-%20Simple%20Distance%20Estimated%203D%20system.frag 10 - Simple Distance Estimated 3D system.frag]
 |-
 | <pre>#define providesColor
 #include "Soft-Raytracer.frag"
@@ -241,7 +241,7 @@ Up = 0.803593,0.507247,-0.311349
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/11%20-%20Simple%20Distance%20Estimated%203D%20fractal.frag 11 - Simple Distance Estimated 3D fractal.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/11%20-%20Simple%20Distance%20Estimated%203D%20fractal.frag 11 - Simple Distance Estimated 3D fractal.frag]
 |-
 | <pre>#include "DE-Raytracer.frag"
 
@@ -318,7 +318,7 @@ Offset = 1,1,1
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/12%20-%20Faster%20raytracing%20of%203D%20fractals.frag 12 - Faster raytracing of 3D fractals.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/12%20-%20Faster%20raytracing%20of%203D%20fractals.frag 12 - Faster raytracing of 3D fractals.frag]
 |-
 | <pre>// There are different ways to speedup
 // raytracing.
@@ -408,7 +408,7 @@ Offset = 1,1,1
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/20%20-%20Progressive%202D.frag 20 - Progressive 2D.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/20%20-%20Progressive%202D.frag 20 - Progressive 2D.frag]
 |-
 | <pre>#include "Progressive2D.frag"
 #include "Complex.frag"
@@ -453,7 +453,7 @@ GaussianAA = true
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/21%20-%20Progressive%202D%20Escape%20Time%20Fractal.frag 21 - Progressive 2D Escape Time Fractal.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/21%20-%20Progressive%202D%20Escape%20Time%20Fractal.frag 21 - Progressive 2D Escape Time Fractal.frag]
 |-
 | <pre>#include "Progressive2DJulia.frag"
 #include "Complex.frag"
@@ -512,7 +512,7 @@ Scaling = -1.9231
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/22%20-%20Progressive%203D%20Rendering.frag 22 - Progressive 3D Rendering.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/22%20-%20Progressive%203D%20Rendering.frag 22 - Progressive 3D Rendering.frag]
 |-
 | <pre>// An example of rendering using the progressive 3D ray tracer, 
 // which makes it possible to use effects like real soft shadows,
@@ -638,7 +638,7 @@ Rotations = 3
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/23%20-%20Working%20with%20the%20back%20buffer.frag 23 - Working with the back buffer.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/23%20-%20Working%20with%20the%20back%20buffer.frag 23 - Working with the back buffer.frag]
 |-
 | <pre>#buffer RGBA16
 #include "2D.frag"
@@ -721,7 +721,7 @@ AntiAlias = 1
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/24%20-%20Pure%203D.frag 24 - Pure 3D.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/24%20-%20Pure%203D.frag 24 - Pure 3D.frag]
 |-
 | <pre>#include "3D.frag"
 uniform sampler2D texture; file[Ditch-River_2k.hdr]
@@ -806,7 +806,7 @@ Diffuse = 1,0,1
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/25%20-%20Image%20Based%20Lighting.frag 25 - Image Based Lighting.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/25%20-%20Image%20Based%20Lighting.frag 25 - Image Based Lighting.frag]
 |-
 | <pre>// An example of Image Based Lighting.
 //
@@ -888,7 +888,7 @@ TextureScale = 1
 |}
 
 {|
-! [https://github.com/3Dickulus/FragM/blob/master/Fragmentarium-Source/Examples/Tutorials/26%20-%203D%20fractals%20without%20a%20DE.frag 26 - 3D fractals without a DE.frag]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/26%20-%203D%20fractals%20without%20a%20DE.frag 26 - 3D fractals without a DE.frag]
 |-
 | <pre>#info Mandelbulb without Distance Estimator
 
