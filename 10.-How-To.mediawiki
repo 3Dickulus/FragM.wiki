@@ -1237,60 +1237,126 @@ DerivativeBias = 0
 |-
 | Source code
 |-
-| <pre>// Write fragment code here...
+| <pre>
+// Output generated from file: /Fragmentarium/FragMTestSuite/EXRChannelTest/testingChannels.frag
+// Created: Sat Jul 18 21:30:49 2020
+// Write fragment code here...
 
 #define providesColor
 #include "MathUtils.frag"
-#include "DE-Raytracer.frag" 
+#include "DE-Raytracer.frag"
 
-#group RGBZTexture
-
+#group Channels
 uniform vec4 v4; slider[(0,0,0,0),(1,1,1,1),(1,1,1,1)]
-
 uniform sampler2D tex; file[test-channels.exr]
 
-float scale = 16./9.; // texture aspect ratio
-
-// return the color from the texture
-vec3 baseColor(vec3 p, vec3 q) {
-	return texture2D(tex,vec2((p.x/scale),p.y)).rgb;
-}
-
 // udQuad from http://www.iquilezles.org/www/articles/distfunctions/distfunctions.htm
-// Quad - exact
-float udQuad( vec3 p, vec3 a, vec3 b, vec3 c, vec3 d )
-{
-    vec3 ba = b - a; vec3 pa = p - a;
-    vec3 cb = c - b; vec3 pb = p - b;
-    vec3 dc = d - c; vec3 pc = p - c;
-    vec3 ad = a - d; vec3 pd = p - d;
-    vec3 nor = cross( ba, ad );
+float dot2( in vec3 v ) { return dot(v,v); }
+float udQuad( vec3 p, vec3 a, vec3 b, vec3 c, vec3 d ) {
 
-    return sqrt(
-    (sign(dot(cross(ba,nor),pa)) +
-     sign(dot(cross(cb,nor),pb)) +
-     sign(dot(cross(dc,nor),pc)) +
-     sign(dot(cross(ad,nor),pd))<3.0)
-     ?
-     min( min( min(
-     dot2(ba*clamp(dot(ba,pa)/dot2(ba),0.0,1.0)-pa),
-     dot2(cb*clamp(dot(cb,pb)/dot2(cb),0.0,1.0)-pb) ),
-     dot2(dc*clamp(dot(dc,pc)/dot2(dc),0.0,1.0)-pc) ),
-     dot2(ad*clamp(dot(ad,pd)/dot2(ad),0.0,1.0)-pd) )
-     :
-     dot(nor,pa)*dot(nor,pa)/dot2(nor) );
+ vec3 ba = b - a;
+ vec3 pa = p - a;
+ vec3 cb = c - b;
+ vec3 pb = p - b;
+ vec3 dc = d - c;
+ vec3 pc = p - c;
+ vec3 ad = a - d;
+ vec3 pd = p - d;
+ vec3 nor = cross( ba, ad);
+ return sqrt(	(sign(dot(cross(ba,nor),pa)) +
+					 sign(dot(cross(cb,nor),pb)) +
+					 sign(dot(cross(dc,nor),pc)) +
+					 sign(dot(cross(ad,nor),pd))<3.0)
+					 ?
+					 min( min( min(
+					 dot2(ba*clamp(dot(ba,pa)/dot2(ba),0.0,1.0)-pa),
+					 dot2(cb*clamp(dot(cb,pb)/dot2(cb),0.0,1.0)-pb) ),
+					 dot2(dc*clamp(dot(dc,pc)/dot2(dc),0.0,1.0)-pc) ),
+					 dot2(ad*clamp(dot(ad,pd)/dot2(ad),0.0,1.0)-pd) )
+					 :
+					 dot(nor,pa)*dot(nor,pa)/dot2(nor) );
+ }
+
+float scale = 16./9.;
+
+vec3 baseColor(vec3 p, vec3 q) {
+
+     	return texture2D(tex,vec2((p.x/scale),p.y)).rgb;
 }
 
-// distort the quad surface with the Z channel from texture.a
 float DE(vec3 pos) {
 
    pos.z+= v4.w*texture2D(tex,vec2((pos.x/scale),pos.y)).a;
    pos*=v4.xyz;
 
-   return udQuad( pos,	vec3(0,0,1),
-			vec3(0,1,1),
-			vec3(scale,1,1),
-			vec3(scale,0,1) );
+   return udQuad( pos, vec3(0,0,1),
+								vec3(0,1,1),
+								vec3(scale,1,1),
+								vec3(scale,0,1) );
 }
+
+#preset Default
+FOV = 0.51132686
+Eye = 0.954419631,-0.702383823,0.594244256
+Target = -1.9541712,5.56087158,0.229176256
+Up = 0.067047704,-0.026748228,-0.993089834
+EquiRectangular = false
+AutoFocus = false
+FocalPlane = 1
+Aperture = 0
+Gamma = 2
+ToneMapping = 5
+Exposure = 1
+Brightness = 1
+Contrast = 1
+AvgLumin = 0.5,0.5,0.5
+Saturation = 1
+LumCoeff = 0.212500006,0.715399981,0.0720999986
+Hue = 0
+GaussianWeight = 1
+AntiAliasScale = 2
+DepthToAlpha = false
+ShowDepth = false
+DepthMagnitude = 1
+Detail = -3.5
+DetailAO = 0
+FudgeFactor = 0.15614035
+MaxDistance = 32
+MaxRaySteps = 2070
+Dither = 1
+NormalBackStep = 1
+AO = 0,0,0,0.74021353
+Specular = 0.3414966
+SpecularExp = 16
+SpecularMax = 32.230216
+SpotLight = 1,1,1,0.400000006
+SpotLightDir = 0.67368422,-0.80701754
+CamLight = 1,1,1,1.08745248
+CamLightMin = 0
+Glow = 1,1,1,0
+GlowMax = 20
+Fog = 0.37741936
+HardShadow = 0
+ShadowSoft = 2
+QualityShadows = false
+Reflection = 0.5
+DebugSun = false
+BaseColor = 0.439215686,1,0.376470588
+OrbitStrength = 0.80106573
+X = 0.5,0.600000024,0.600000024,0.699999988
+Y = 1,0.600000024,0,0.400000006
+Z = 0.800000012,0.779999971,1,0.5
+R = 0.400000006,0.699999988,1,0.119999997
+BackgroundColor = 0.243137255,0.356862745,0.411764706
+GradientBackground = 0
+CycleColors = false
+Cycles = 1.1
+EnableFloor = true
+FloorNormal = 0,0,1
+FloorHeight = 0.999999999
+FloorColor = 0.0549019608,0.125490196,0.0470588235
+v4 = 0,0,1,1
+tex = test-channels.exr R;G;B;Z
+#endpreset
 </pre>
 |}
