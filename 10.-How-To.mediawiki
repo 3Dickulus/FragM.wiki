@@ -1222,7 +1222,7 @@ DerivativeBias = 0
 ===Using the Z channel===
 {|
 |-
-! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/tree/master/Tutorials no frag yet]
+! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/tree/master/Tutorials no frag in Examples yet]
 |-
 | Selecting "Depth to Alpha" from the "Post" tab will save RGBZ images when using OpenEXR format that FragM can load and use. The first thing you need to do is render a few for testing.
 |-
@@ -1360,6 +1360,16 @@ tex = test-channels.exr R;G;B;Z
 #endpreset
 </pre>
 
+Exr image. (png for display purposes)
+
+[[https://user-images.githubusercontent.com/4978723/182507128-5ead1324-b5cd-4078-aa5c-a15e005cad56.png|alt=test-channels]]
+
+
+Default preset using EXR image as displacement.
+
+[[https://user-images.githubusercontent.com/4978723/182506929-1befb0e3-4c9d-45c8-9bcd-ade9c9767066.jpg|alt=channel-test]]
+
+
+For this HowTo you will need to create test-channels.exr rendered with "Z to Alpha" option or use an EXR image with RGBZ channels.
+
 |}
-![channel-test](https://user-images.githubusercontent.com/4978723/182506929-1befb0e3-4c9d-45c8-9bcd-ade9c9767066.jpg)
-![test-channels](https://user-images.githubusercontent.com/4978723/182507128-5ead1324-b5cd-4078-aa5c-a15e005cad56.png)
