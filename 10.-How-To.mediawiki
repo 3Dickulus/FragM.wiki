@@ -20,8 +20,9 @@
 |-
 |
 # Select "Progressive" and "Stop" from the rendermode toolbar.
-# Select the KeyFrame you want to edit from the "Preset" pull down menu in the "Variable Editor" and "Apply" as current view<br />
-# Make changes to your view, where you look at, location etc. using the mouse buttons, wheel and or keyboard control in the GL view area.
+# Select the KeyFrame you want to edit from the "Preset" pull down menu in the "Variable Editor".
+# "Apply" as current view.
+# Make adjusments to the camera position using the mouse buttons, wheel and or keyboard control.
 # In the main menu select "Edit->Insert Command->Presets->Insert Preset From Current Settings"<br /> or press the "F8" key.
 
  You will be shown "KeyFrame.nnn" where nnn is the same number as the currently<br /> selected frame. New camera coordinates will replace the block marked keyframe.
