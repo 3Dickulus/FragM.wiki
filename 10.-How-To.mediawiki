@@ -1359,4 +1359,7 @@ v4 = 0,0,1,1
 tex = test-channels.exr R;G;B;Z
 #endpreset
 </pre>
+![channel-test](https://user-images.githubusercontent.com/4978723/182506929-1befb0e3-4c9d-45c8-9bcd-ade9c9767066.jpg)
+![test-channels](https://user-images.githubusercontent.com/4978723/182507128-5ead1324-b5cd-4078-aa5c-a15e005cad56.png)
+
 |}
