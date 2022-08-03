@@ -1370,6 +1370,7 @@ Default preset using EXR image as displacement.
 [[https://user-images.githubusercontent.com/4978723/182506929-1befb0e3-4c9d-45c8-9bcd-ade9c9767066.jpg|alt=channel-test]]
 
 
-For this HowTo you will need to create test-channels.exr rendered with "Z to Alpha" option or use an EXR image with RGBZ channels.
+For this HowTo you will need to create test-channels.exr rendered with "Z to Alpha" option
+or use an EXR image with RGBZ channels.
 
 |}
