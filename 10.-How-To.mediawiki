@@ -4,14 +4,11 @@
 ! [https://github.com/3Dickulus/Fragmentarium_Examples_Folder/blob/master/Tutorials/30%20-%20Simple%20Keyframe%20Animation.frag 30 - Simple Keyframe Animation.frag]
 |-
 | # Select "Progressive" and "Stop" from the rendermode toolbar.
-# Select Menu Item... Edit->Insert Command->Presets->Insert Preset From Current Settings<br /> or Push the "F8" key.
+# Select Menu Item... Edit->Insert Command->Presets->Insert Preset From Current Settings<br /> or Push the "F8" key. This will give you the opportunity to choose a name or use the one provided.<br />By default it will be named "KeyFrame.nnn".<br />This will auto increment as you add keyframes.<br />Select OK or press Return to add this as a KeyFrame.
+# Change the camera position by navigating with the keyboard or mouse.<br />Push the "F8" key. Repeat...
 # After adding keyframes select the "Animation" button then select "Play".<br /> You should see your animation playing.
 
- This will give you the opportunity to choose a name or use the one provided.
- For a NON-KeyFrame preset change the name to whatever you like.
- Leave it as is to add this as a KeyFrame, must be named "KeyFrame.nnn"<br /> and it will auto increment as you add new ones.
-
- Must have at least 2 KeyFrames to begin animating<br /> so move the camera and add another one.
+ Must have at least 2 KeyFrames to begin animating.
 
  Suggest starting with only a default Preset.
 
